@@ -4,30 +4,60 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Jayraj Miniyar | Verified Architect Portfolio</title>
-    
+    <title>Jayraj Miniyar | Enterprise Architect — JM360</title>
+
     <!-- Primary Meta Tags -->
-    <meta name="title" content="Jayraj Miniyar | Verified Architect Portfolio" />
-    <meta name="description" content="Portfolio of Jayraj Miniyar, Enterprise Architect & Technology Leader specializing in high-throughput payment processing and scalable API platforms for global financial systems." />
-    <meta name="keywords" content="Jayraj Miniyar, Enterprise Architect, TOGAF, GCP Architect, Financial Systems, API Platforms, Microservices, Cloud Architecture" />
+    <meta name="title" content="Jayraj Miniyar | Enterprise Architect — JM360" />
+    <meta name="description"
+        content="Portfolio of Jayraj Miniyar, Enterprise Architect &amp; Technology Leader specializing in high-throughput payment processing and scalable API platforms for global financial systems." />
+    <meta name="keywords"
+        content="Jayraj Miniyar, JM360, Enterprise Architect, TOGAF, GCP Architect, Financial Systems, API Platforms, Microservices, Cloud Architecture" />
     <meta name="author" content="Jayraj Miniyar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://jayy2kok.github.io/" />
+    <meta name="theme-color" content="#161210" id="meta-theme-color" />
+    <link rel="canonical" href="https://jm360.in/" />
+
+    <!-- JM360 Wayfinder Favicons -->
+    <link rel="icon" type="image/svg+xml" href="images/brand/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://jayy2kok.github.io/" />
-    <meta property="og:title" content="Jayraj Miniyar | Verified Architect Portfolio" />
-    <meta property="og:description" content="Enterprise Architect & Technology Leader with 18+ years of experience architecting global financial systems for top-tier investment banks." />
-    <meta property="og:image" content="https://jayy2kok.github.io/images/jayraj-portrait.png" />
+    <meta property="og:url" content="https://jm360.in/" />
+    <meta property="og:site_name" content="JM360" />
+    <meta property="og:title" content="Jayraj Miniyar | Enterprise Architect — JM360" />
+    <meta property="og:description"
+        content="Enterprise Architect &amp; Technology Leader architecting global financial systems, high-throughput payments, and scalable API platforms for top-tier investment banks." />
+    <meta property="og:image" content="https://jm360.in/images/brand/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="JM360 — Wayfinder compass mark and wordmark" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://jayy2kok.github.io/" />
-    <meta property="twitter:title" content="Jayraj Miniyar | Verified Architect Portfolio" />
-    <meta property="twitter:description" content="Enterprise Architect & Technology Leader with 18+ years of experience architecting global financial systems for top-tier investment banks." />
-    <meta property="twitter:image" content="https://jayy2kok.github.io/images/jayraj-portrait.png" />
-    
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://jm360.in/" />
+    <meta name="twitter:title" content="Jayraj Miniyar | Enterprise Architect — JM360" />
+    <meta name="twitter:description"
+        content="Enterprise Architect &amp; Technology Leader architecting global financial systems, high-throughput payments, and scalable API platforms for top-tier investment banks." />
+    <meta name="twitter:image" content="https://jm360.in/images/brand/og-image.png" />
+    <meta name="twitter:image:alt" content="JM360 — Wayfinder compass mark and wordmark" />
+
+    <!-- Apply saved theme before paint to prevent flash -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('jm360-theme');
+                var isDark = saved ? saved === 'dark' : true;
+                document.documentElement.classList.toggle('dark', isDark);
+                var meta = document.getElementById('meta-theme-color');
+                if (meta) meta.setAttribute('content', isDark ? '#161210' : '#F4F1E8');
+            } catch (e) {
+                document.documentElement.classList.add('dark');
+            }
+        })();
+    </script>
+
     <!-- Structured Data -->
     <script type="application/ld+json">
     {
@@ -35,8 +65,12 @@
       "@type": "Person",
       "name": "Jayraj Miniyar",
       "jobTitle": "Enterprise Architect",
-      "url": "https://jayy2kok.github.io/",
-      "image": "https://jayy2kok.github.io/images/jayraj-portrait.png",
+      "url": "https://jm360.in/",
+      "image": "https://jm360.in/images/jayraj-portrait.png",
+      "sameAs": [
+        "https://www.linkedin.com/in/jminiyar/",
+        "https://github.com/jayy2kok"
+      ],
       "worksFor": {
         "@type": "Organization",
         "name": "Deutsche Bank"
@@ -53,902 +87,877 @@
       ]
     }
     </script>
+
     <link href="css/fonts.css" rel="stylesheet" />
     <link href="css/styles.css" rel="stylesheet" />
 </head>
 
-<body
-    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary/30 selection:text-primary">
-    <nav class="fixed top-0 w-full z-50 glass-nav">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <div class="flex items-center gap-2 group cursor-pointer">
-                <div
-                    class="h-10 w-10 bg-primary/10 border border-primary/30 rounded flex items-center justify-center text-primary font-bold text-xl group-hover:bg-primary group-hover:text-background-dark transition-all duration-300">
-                    JM
-                </div>
-                <span class="text-slate-100 font-bold tracking-tighter text-lg hidden sm:inline-block">JAYRAJ
-                    MINIYAR</span>
+<body class="bg-canvas text-ink antialiased selection:bg-jm-accent/30 selection:text-ink">
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] jm-btn-primary px-4 py-2 text-sm">
+        Skip to content
+    </a>
+
+    <!-- Thin JM360 Wayfinder Brand Line -->
+    <div class="jm-brand-line w-full">
+        <div class="max-w-wayfinder mx-auto px-5 sm:px-8 h-8 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-1.5 h-1.5 rounded-full bg-jm-accent shrink-0" aria-hidden="true"></span>
+                <span class="font-mono text-[11px] font-semibold tracking-[0.14em] uppercase text-ink shrink-0">
+                    jm360.in
+                </span>
+                <span class="text-rule select-none hidden sm:inline" aria-hidden="true">/</span>
+                <span class="font-mono text-[11px] tracking-[0.04em] text-muted truncate hidden sm:inline">
+                    A living constellation of everything I build.
+                </span>
             </div>
-            <div class="hidden md:flex items-center gap-8">
-                <a class="text-sm font-medium text-slate-400 hover:text-primary transition-colors"
-                    href="#about">About</a>
-                <a class="text-sm font-medium text-slate-400 hover:text-primary transition-colors"
-                    href="#skills">Skills</a>
-                <a class="text-sm font-medium text-slate-400 hover:text-primary transition-colors"
-                    href="#experience">Experience</a>
-                <a class="text-sm font-medium text-slate-400 hover:text-primary transition-colors"
-                    href="#projects">Projects</a>
-                <a class="px-5 py-2 bg-primary/10 border border-primary text-primary text-sm font-bold rounded hover:bg-primary hover:text-background-dark transition-all duration-300"
-                    href="#contact">
-                    Get In Touch
+            <div class="font-mono text-[11px] tracking-[0.08em] text-muted tabular-nums shrink-0 flex items-center gap-2">
+                <span class="hidden md:inline">18.52° N · 73.86° E</span>
+                <span class="text-rule hidden md:inline" aria-hidden="true">|</span>
+                <span class="uppercase">Pune, IN</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Wayfinder Navigation -->
+    <header class="sticky top-0 z-50 jm-nav">
+        <div class="max-w-wayfinder mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+            <!-- Inline JM360 Wayfinder Horizontal Lockup (inherits loaded Outfit + theme colors) -->
+            <a href="#top" class="flex items-center gap-2.5 shrink-0 min-h-[44px] focus-visible:rounded-md"
+                aria-label="JM360 home — Jayraj Miniyar">
+                <svg class="h-8 w-auto block" viewBox="0 0 320 96" fill="none" role="img" aria-hidden="true">
+                    <g transform="translate(6 14) scale(0.34)">
+                        <g stroke="currentColor" stroke-width="15" stroke-linecap="round">
+                            <path d="M175.2 127.4 A80 80 0 0 1 127.4 175.2" />
+                            <path d="M72.6 175.2 A80 80 0 0 1 24.8 127.4" />
+                            <path d="M24.8 72.6 A80 80 0 0 1 72.6 24.8" />
+                            <path d="M127.4 24.8 A80 80 0 0 1 175.2 72.6" />
+                        </g>
+                        <path
+                            d="M100 28 L118 82 L172 100 L118 118 L100 172 L82 118 L28 100 L82 82 Z"
+                            fill="#FF6B4A" stroke="#FF6B4A" stroke-width="6" stroke-linejoin="round" />
+                    </g>
+                    <text x="84" y="66" font-family="'Outfit', sans-serif" font-size="58" font-weight="700"
+                        letter-spacing="-1" fill="currentColor">JM36</text>
+                    <circle cx="256" cy="46" r="20" stroke="#FF6B4A" stroke-width="10" />
+                    <path d="M256 34 L260 42 L268 46 L260 50 L256 58 L252 50 L244 46 L252 42 Z" fill="#FF6B4A" />
+                </svg>
+                <span class="hidden lg:inline-block h-4 w-px bg-rule mx-0.5" aria-hidden="true"></span>
+                <span class="hidden lg:inline-block font-mono text-[11px] font-medium tracking-[0.12em] uppercase text-muted">
+                    Jayraj Miniyar
+                </span>
+            </a>
+
+            <nav aria-label="Primary" class="hidden md:flex items-center gap-7">
+                <a class="jm-nav-link" href="#about">About</a>
+                <a class="jm-nav-link" href="#skills">Skills</a>
+                <a class="jm-nav-link" href="#experience">Experience</a>
+                <a class="jm-nav-link" href="#projects">Projects</a>
+                <a class="jm-nav-link" href="#endorsements">Endorsements</a>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Light / Dark Mode Toggle -->
+                <button id="theme-toggle" type="button"
+                    class="jm-btn-secondary h-11 px-3 inline-flex items-center justify-center gap-2 text-xs font-mono uppercase tracking-[0.08em]"
+                    aria-label="Switch to light parchment theme" aria-pressed="false" title="Toggle Espresso / Parchment theme">
+                    <svg id="theme-icon-sun" class="w-[18px] h-[18px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                    </svg>
+                    <svg id="theme-icon-moon" class="w-[18px] h-[18px] shrink-0 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+                    </svg>
+                    <span class="hidden sm:inline" id="theme-label">Paper</span>
+                </button>
+
+                <a class="hidden md:inline-flex jm-btn-primary h-11 px-5 items-center text-sm" href="#contact">
+                    Get in Touch
                 </a>
-            </div>
-            <button id="mobile-menu-btn" class="md:hidden text-primary"
-                onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
-                <span class="material-symbols-outlined">menu</span>
-            </button>
-        </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-surface-dark/95 backdrop-blur-lg border-t border-primary/10">
-            <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col gap-4">
-                <a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors py-2 border-b border-white/5"
-                    href="#about" onclick="document.getElementById('mobile-menu').classList.add('hidden')">About</a>
-                <a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors py-2 border-b border-white/5"
-                    href="#skills" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Skills</a>
-                <a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors py-2 border-b border-white/5"
-                    href="#experience"
-                    onclick="document.getElementById('mobile-menu').classList.add('hidden')">Experience</a>
-                <a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors py-2 border-b border-white/5"
-                    href="#projects"
-                    onclick="document.getElementById('mobile-menu').classList.add('hidden')">Projects</a>
-                <a class="px-5 py-2 bg-primary/10 border border-primary text-primary text-sm font-bold rounded hover:bg-primary hover:text-background-dark transition-all duration-300 text-center mt-2"
-                    href="#contact" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Get In
-                    Touch</a>
+
+                <button id="mobile-menu-btn" type="button"
+                    class="md:hidden jm-btn-secondary h-11 w-11 inline-flex items-center justify-center"
+                    aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+                        <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                </button>
             </div>
         </div>
-    </nav>
-    <main>
-        <section class="relative min-h-screen flex items-center pt-20 blueprint-bg overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-background-dark/50 to-background-dark">
-            </div>
-            <div class="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-7">
-                    <p class="text-primary font-mono mb-4 flex items-center gap-2">
-                        <span class="h-[1px] w-12 bg-primary"></span>
-                        Architecting Financial Ecosystems
-                    </p>
-                    <h1 class="text-6xl md:text-8xl font-black text-slate-100 tracking-tight leading-none mb-6">
-                        Jayraj <br /><span class="text-primary">Miniyar.</span>
-                    </h1>
-                    <h2 class="text-2xl md:text-3xl font-bold text-slate-400 mb-6 max-w-2xl">
-                        Enterprise Architect &amp; Technology Leader
-                    </h2>
-                    <p class="text-lg text-slate-400 max-w-xl leading-relaxed mb-10">
-                        Over <span id="hero-experience-years"></span> years of experience in architecting global
-                        financial systems for top-tier investment
-                        banks. Specializing in high-throughput payment processing and scalable API platforms.
-                    </p>
-                    <div class="flex flex-wrap gap-4">
-                        <a class="px-8 py-4 bg-primary text-background-dark font-bold rounded-lg hover:shadow-[0_0_20px_rgba(37,244,195,0.4)] transition-all flex items-center gap-2"
-                            href="#projects">
-                            View My Work
-                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
-                        </a>
-                        <a class="px-8 py-4 border-2 border-secondary-gold text-secondary-gold font-bold rounded-lg hover:bg-secondary-gold/10 transition-all flex items-center gap-2"
-                            href="#contact">
-                            Get In Touch
-                            <span class="material-symbols-outlined text-sm">mail</span>
-                        </a>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-rule">
+            <nav aria-label="Mobile" class="max-w-wayfinder mx-auto px-5 py-4 flex flex-col">
+                <a class="py-3 text-sm font-semibold text-ink border-b border-rule hover:text-accent-text transition-colors"
+                    href="#about">01 · About</a>
+                <a class="py-3 text-sm font-semibold text-ink border-b border-rule hover:text-accent-text transition-colors"
+                    href="#skills">02 · Skills</a>
+                <a class="py-3 text-sm font-semibold text-ink border-b border-rule hover:text-accent-text transition-colors"
+                    href="#experience">03 · Experience</a>
+                <a class="py-3 text-sm font-semibold text-ink border-b border-rule hover:text-accent-text transition-colors"
+                    href="#projects">04 · Projects</a>
+                <a class="py-3 text-sm font-semibold text-ink border-b border-rule hover:text-accent-text transition-colors"
+                    href="#endorsements">05 · Endorsements</a>
+                <a class="jm-btn-primary mt-4 h-11 inline-flex items-center justify-center text-sm"
+                    href="#contact">Get in Touch</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- HERO STAGE -->
+        <section id="top" class="jm-hero-stage border-b border-rule">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8 py-14 md:py-20 lg:py-24">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                    <!-- Editorial Copy Column -->
+                    <div class="lg:col-span-7">
+                        <p class="jm-eyebrow flex items-center gap-3 mb-5">
+                            <span class="inline-block w-8 h-[1.5px] bg-jm-accent" aria-hidden="true"></span>
+                            Architecting Financial Ecosystems
+                        </p>
+
+                        <h1 class="font-display font-bold text-ink tracking-[-0.03em] leading-[1.02] mb-5"
+                            style="font-size: clamp(3rem, 6.4vw, 4.75rem);">
+                            Jayraj<br />
+                            Miniyar.
+                        </h1>
+
+                        <p class="font-display font-semibold text-xl sm:text-2xl text-muted tracking-[-0.01em] mb-6 max-w-xl">
+                            Enterprise Architect &amp; Technology Leader
+                        </p>
+
+                        <p class="text-[16px] leading-[1.65] text-muted max-w-[60ch] mb-9">
+                            Over <span id="hero-experience-years" class="text-ink font-semibold tabular-nums">18</span>
+                            years architecting global financial systems for top-tier investment banks. Specializing in
+                            high-throughput payment processing and scalable API platforms across 90+ countries.
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-3 mb-10">
+                            <a class="jm-btn-primary h-12 px-6 inline-flex items-center gap-2 text-sm" href="#projects">
+                                View My Work
+                                <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                            </a>
+                            <a class="jm-btn-secondary h-12 px-6 inline-flex items-center gap-2 text-sm"
+                                href="documents/Resume_Jayraj_2025.pdf" target="_blank" rel="noopener noreferrer">
+                                <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" /><path d="M14 2v6h6M8 13h8M8 17h6" /></svg>
+                                Resume (PDF)
+                            </a>
+                        </div>
+
+                        <!-- Key Coordinates / Signal Strip -->
+                        <dl class="grid grid-cols-3 gap-4 sm:gap-6 pt-7 border-t border-rule max-w-lg">
+                            <div>
+                                <dt class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted mb-1">Tenure</dt>
+                                <dd id="experience-counter"
+                                    class="font-display font-bold text-2xl sm:text-3xl text-ink tabular-nums leading-none">18+</dd>
+                                <dd class="font-mono text-[10px] text-muted mt-1">Years</dd>
+                            </div>
+                            <div>
+                                <dt class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted mb-1">Current</dt>
+                                <dd class="font-display font-bold text-2xl sm:text-3xl text-ink leading-none">DB</dd>
+                                <dd class="font-mono text-[10px] text-muted mt-1">Deutsche Bank</dd>
+                            </div>
+                            <div>
+                                <dt class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted mb-1">Reach</dt>
+                                <dd class="font-display font-bold text-2xl sm:text-3xl text-ink tabular-nums leading-none">90+</dd>
+                                <dd class="font-mono text-[10px] text-muted mt-1">Countries</dd>
+                            </div>
+                        </dl>
                     </div>
-                </div>
-                <div class="lg:col-span-5 hidden lg:block relative">
-                    <div
-                        class="relative w-full aspect-[4/5] rounded-2xl p-2 border border-primary/30 bg-surface-dark/50 backdrop-blur-sm group hover:border-primary transition-all duration-500">
-                        <div
-                            class="absolute -top-4 -right-4 w-24 h-24 border-t-2 border-r-2 border-primary/40 rounded-tr-3xl">
-                        </div>
-                        <div
-                            class="absolute -bottom-4 -left-4 w-24 h-24 border-b-2 border-l-2 border-secondary-gold/40 rounded-bl-3xl">
-                        </div>
-                        <div class="w-full h-full rounded-xl overflow-hidden relative bg-accent-dark">
-                            <img alt="Jayraj Miniyar Portrait"
-                                class="w-full h-full object-cover object-top opacity-90 group-hover:opacity-100 transition-opacity duration-500 grayscale hover:grayscale-0"
-                                src="images/jayraj-portrait.png" />
-                            <div
-                                class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-60">
-                            </div>
-                            <div
-                                class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-surface-dark/95 to-transparent">
-                                <div class="flex items-end justify-between border-t border-primary/20 pt-4">
-                                    <div>
-                                        <div id="experience-counter" class="text-4xl font-black text-primary mb-1">18+
-                                        </div>
-                                        <div class="text-slate-300 font-medium uppercase tracking-widest text-xs">Years
-                                            Experience</div>
-                                    </div>
-                                    <div class="flex flex-col items-end gap-1">
-                                        <div
-                                            class="flex items-center gap-2 text-slate-300 text-xs font-mono bg-background-dark/50 px-2 py-1 rounded border border-white/5">
-                                            <span
-                                                class="material-symbols-outlined text-secondary-gold text-sm">verified</span>
-                                            <span>TOGAF 9 - Enterprise Architect</span>
-                                        </div>
-                                        <div
-                                            class="flex items-center gap-2 text-slate-300 text-xs font-mono bg-background-dark/50 px-2 py-1 rounded border border-white/5">
-                                            <span
-                                                class="material-symbols-outlined text-secondary-gold text-sm">cloud</span>
+
+                    <!-- Portrait Frame (Original Corner-Bracket Inspiration, Hidden on Mobile) -->
+                    <div class="lg:col-span-5 hidden lg:flex justify-end">
+                        <figure class="jm-portrait-frame relative w-full max-w-[400px] p-2.5 group">
+                            <div class="jm-portrait-bracket-tr pointer-events-none absolute -top-4 -right-4 w-24 h-24"
+                                aria-hidden="true"></div>
+                            <div class="jm-portrait-bracket-bl pointer-events-none absolute -bottom-4 -left-4 w-24 h-24"
+                                aria-hidden="true"></div>
+
+                            <div class="relative aspect-[4/5] w-full rounded-panel overflow-hidden bg-recessed">
+                                <img alt="Portrait of Jayraj Miniyar, Enterprise Architect"
+                                    class="jm-portrait-img w-full h-full object-cover object-top"
+                                    src="images/jayraj-portrait.png" />
+                                <div class="jm-portrait-vignette pointer-events-none absolute inset-0"
+                                    aria-hidden="true"></div>
+                                <figcaption
+                                    class="jm-portrait-scrim absolute inset-x-0 bottom-0 p-5 pt-16 flex flex-col gap-2.5">
+                                    <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-jm-paper/75">
+                                        360&deg; Index &middot; Verified Credentials
+                                    </span>
+                                    <div class="flex flex-wrap gap-2">
+                                        <span
+                                            class="jm-portrait-pill inline-flex items-center gap-1.5 rounded-chip px-2.5 py-1 font-mono text-[11px] font-medium">
+                                            <svg class="w-3.5 h-3.5 text-jm-accent shrink-0" viewBox="0 0 24 24"
+                                                fill="none" stroke="currentColor" stroke-width="1.9"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path d="M12 2 15.09 5.26 19.5 5.5 19.74 9.91 22.99 13 19.74 16.09 19.5 20.5 15.09 20.74 12 24 8.91 20.74 4.5 20.5 4.26 16.09 1.01 13 4.26 9.91 4.5 5.5 8.91 5.26 12 2Z"
+                                                    transform="scale(0.88) translate(1.6 1)" />
+                                                <path d="m9 12 2 2 4-4" />
+                                            </svg>
+                                            <span>TOGAF 9 &middot; Enterprise Architect</span>
+                                        </span>
+                                        <span
+                                            class="jm-portrait-pill inline-flex items-center gap-1.5 rounded-chip px-2.5 py-1 font-mono text-[11px] font-medium">
+                                            <svg class="w-3.5 h-3.5 text-jm-accent shrink-0" viewBox="0 0 24 24"
+                                                fill="none" stroke="currentColor" stroke-width="1.9"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                                            </svg>
                                             <span>GCP Architect</span>
-                                        </div>
+                                        </span>
                                     </div>
-                                </div>
+                                </figcaption>
                             </div>
-                        </div>
+                        </figure>
                     </div>
                 </div>
             </div>
         </section>
-        <section class="py-24 bg-background-dark" id="about">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
-                    <div class="lg:col-span-1">
-                        <h2 class="text-3xl font-bold text-slate-100 flex items-center gap-4 mb-8">
+
+        <!-- 01 / ABOUT & PLUM STRENGTHS -->
+        <section id="about" class="py-16 md:py-24 border-b border-rule">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5">
+                        <p class="jm-eyebrow mb-3">01 / Field Notes</p>
+                        <h2 class="font-display font-bold text-3xl md:text-4xl text-ink tracking-[-0.02em] leading-[1.1] mb-6">
                             About Me
                         </h2>
-                        <div class="space-y-6 text-slate-400 leading-relaxed">
+                        <div class="space-y-5 text-[15px] leading-[1.68] text-muted max-w-[60ch]">
                             <p>
                                 I am a strategic thinker and technical specialist dedicated to solving complex
                                 architectural challenges in the global banking sector.
                             </p>
                             <p>
-                                My journey through institutions like <span class="text-primary">Deutsche Bank</span>,
-                                <span class="text-primary">Citibank</span>, and <span class="text-primary">HSBC</span>
-                                has shaped my approach to building robust, resilient, and highly secure payment
-                                infrastructures.
+                                My journey through <strong class="text-ink font-semibold">Deutsche Bank</strong>,
+                                <strong class="text-ink font-semibold">Citibank</strong>, and
+                                <strong class="text-ink font-semibold">HSBC</strong> has shaped my approach to building
+                                robust, resilient, and highly secure payment infrastructures.
                             </p>
-                            <p class="border-l-2 border-secondary-gold pl-4 text-slate-300">
-                                Beyond technical architecture, I am deeply committed to <span
-                                    class="text-secondary-gold font-semibold">Building High-Performance Teams</span> and
-                                <span class="text-secondary-gold font-semibold">Mentorship</span>. I believe in
-                                fostering a culture of continuous learning and empowering engineering teams to take
-                                ownership of complex solutions.
-                            </p>
+                            <blockquote class="border-l-2 border-jm-accent pl-4 py-1 text-ink">
+                                Beyond technical architecture, I am deeply committed to
+                                <strong class="font-semibold">Building High-Performance Teams</strong> and
+                                <strong class="font-semibold">Mentorship</strong> — fostering continuous learning and
+                                empowering engineering teams to own complex solutions.
+                            </blockquote>
                         </div>
                     </div>
-                    <div class="lg:col-span-2 flex flex-col">
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                            <div
-                                class="glow-card bg-surface-dark p-6 rounded-xl border border-primary/10 group flex flex-col h-full">
-                                <div class="flex items-center gap-4 mb-4">
-                                    <div
-                                        class="h-12 w-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform flex-shrink-0">
-                                        <span class="material-symbols-outlined">lightbulb</span>
-                                    </div>
-                                    <div>
-                                        <h3 class="text-slate-100 font-bold text-lg leading-tight">Innovation</h3>
-                                        <span
-                                            class="text-[10px] text-primary/50 uppercase font-bold tracking-tighter">Plum
-                                            Top Talent</span>
-                                    </div>
-                                </div>
-                                <p class="text-slate-300 text-sm font-medium mb-4 italic">The ability to generate novel
-                                    solutions and creative ideas to solve problems.</p>
-                                <ul class="space-y-3 text-slate-400 text-sm leading-relaxed flex-grow">
-                                    <li class="flex items-start gap-2">
-                                        <span
-                                            class="material-symbols-outlined text-primary text-[16px] mt-0.5 mt-0.5">check_circle</span>
-                                        <span>Extraordinary at finding ways to improve work quality—not settling for
-                                            "good enough".</span>
-                                    </li>
-                                    <li class="flex items-start gap-2">
-                                        <span
-                                            class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
-                                        <span>Strong at working with abstract ideas and developing unconventional
-                                            solutions.</span>
-                                    </li>
-                                </ul>
-                            </div>
 
-                            <div
-                                class="glow-card bg-surface-dark p-6 rounded-xl border border-primary/10 group flex flex-col h-full">
-                                <div class="flex items-center gap-4 mb-4">
-                                    <div
-                                        class="h-12 w-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform flex-shrink-0">
-                                        <span class="material-symbols-outlined">balance</span>
-                                    </div>
-                                    <div>
-                                        <h3 class="text-slate-100 font-bold text-lg leading-tight">Decision Making</h3>
-                                        <span
-                                            class="text-[10px] text-primary/50 uppercase font-bold tracking-tighter">Plum
-                                            Top Talent</span>
-                                    </div>
-                                </div>
-                                <p class="text-slate-300 text-sm font-medium mb-4 italic">The ability to make
-                                    high-quality
-                                    decisions based on limited information.</p>
-                                <ul class="space-y-3 text-slate-400 text-sm leading-relaxed flex-grow">
-                                    <li class="flex items-start gap-2">
-                                        <span
-                                            class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
-                                        <span>Exceptional at anticipating problems and choosing forward-thinking
-                                            solutions.</span>
-                                    </li>
-                                    <li class="flex items-start gap-2">
-                                        <span
-                                            class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
-                                        <span>Strong at critically evaluating info and using facts and logic to support
-                                            decisions.</span>
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div
-                                class="glow-card bg-surface-dark p-6 rounded-xl border border-primary/10 group flex flex-col h-full">
-                                <div class="flex items-center gap-4 mb-4">
-                                    <div
-                                        class="h-12 w-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary group-hover:scale-110 transition-transform flex-shrink-0">
-                                        <span class="material-symbols-outlined">forum</span>
-                                    </div>
-                                    <div>
-                                        <h3 class="text-slate-100 font-bold text-lg leading-tight">Communication</h3>
-                                        <span
-                                            class="text-[10px] text-primary/50 uppercase font-bold tracking-tighter">Plum
-                                            Top Talent</span>
-                                    </div>
-                                </div>
-                                <p class="text-slate-300 text-sm font-medium mb-4 italic">The ability to convey ideas
-                                    effectively and identify messages others attempt to convey.</p>
-                                <ul class="space-y-3 text-slate-400 text-sm leading-relaxed flex-grow">
-                                    <li class="flex items-start gap-2">
-                                        <span
-                                            class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
-                                        <span>Strong at speaking clearly, conveying positivity, and being
-                                            sociable.</span>
-                                    </li>
-                                    <li class="flex items-start gap-2">
-                                        <span
-                                            class="material-symbols-outlined text-primary text-[16px] mt-0.5">check_circle</span>
-                                        <span>Very capable of knowing the "right thing" to say and understanding
-                                            reactions.</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="text-right mt-4 pr-2">
+                    <div class="lg:col-span-7">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">
+                                Top Talent Profile · Plum Assessment
+                            </span>
                             <a href="https://secure.plum.io/en/p/3kG6SvaBz3dm3-aK4rguhQ" target="_blank"
-                                class="text-[10px] text-slate-500 hover:text-primary transition-colors inline-flex items-center gap-1 font-bold uppercase tracking-widest">
-                                Source: Plum Talent Assessment
-                                <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+                                rel="noopener noreferrer"
+                                class="jm-inline-link font-mono text-[11px] inline-flex items-center gap-1">
+                                Verify
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
                             </a>
                         </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <article class="jm-card p-5 flex flex-col">
+                                <div class="h-10 w-10 rounded-btn bg-recessed border border-rule flex items-center justify-center text-accent-text mb-4 shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14" /></svg>
+                                </div>
+                                <h3 class="font-display font-bold text-ink text-base leading-tight mb-2">Innovation</h3>
+                                <p class="text-sm leading-[1.55] text-ink/90 italic mb-4">
+                                    Generating novel solutions and creative ideas to solve problems.
+                                </p>
+                                <ul class="space-y-2.5 text-[13px] leading-[1.55] text-muted mt-auto">
+                                    <li class="flex items-start gap-2">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-jm-accent mt-2 shrink-0" aria-hidden="true"></span>
+                                        <span>Extraordinary at improving work quality — not settling for &ldquo;good enough&rdquo;.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-jm-accent mt-2 shrink-0" aria-hidden="true"></span>
+                                        <span>Strong at working with abstract ideas and unconventional solutions.</span>
+                                    </li>
+                                </ul>
+                            </article>
+
+                            <article class="jm-card p-5 flex flex-col">
+                                <div class="h-10 w-10 rounded-btn bg-recessed border border-rule flex items-center justify-center text-accent-text mb-4 shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 21h14M3 7h18M6 7l-3 7h6l-3-7Zm12 0-3 7h6l-3-7Z" /></svg>
+                                </div>
+                                <h3 class="font-display font-bold text-ink text-base leading-tight mb-2">Decision Making</h3>
+                                <p class="text-sm leading-[1.55] text-ink/90 italic mb-4">
+                                    High-quality decisions based on limited information.
+                                </p>
+                                <ul class="space-y-2.5 text-[13px] leading-[1.55] text-muted mt-auto">
+                                    <li class="flex items-start gap-2">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-jm-accent mt-2 shrink-0" aria-hidden="true"></span>
+                                        <span>Exceptional at anticipating problems and choosing forward-thinking paths.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-jm-accent mt-2 shrink-0" aria-hidden="true"></span>
+                                        <span>Critically evaluates facts and logic to back every decision.</span>
+                                    </li>
+                                </ul>
+                            </article>
+
+                            <article class="jm-card p-5 flex flex-col">
+                                <div class="h-10 w-10 rounded-btn bg-recessed border border-rule flex items-center justify-center text-accent-text mb-4 shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z" /></svg>
+                                </div>
+                                <h3 class="font-display font-bold text-ink text-base leading-tight mb-2">Communication</h3>
+                                <p class="text-sm leading-[1.55] text-ink/90 italic mb-4">
+                                    Conveying ideas clearly and reading what others mean.
+                                </p>
+                                <ul class="space-y-2.5 text-[13px] leading-[1.55] text-muted mt-auto">
+                                    <li class="flex items-start gap-2">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-jm-accent mt-2 shrink-0" aria-hidden="true"></span>
+                                        <span>Strong at speaking clearly, conveying positivity, and aligning teams.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-jm-accent mt-2 shrink-0" aria-hidden="true"></span>
+                                        <span>Capable of reading reactions and choosing the right message.</span>
+                                    </li>
+                                </ul>
+                            </article>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="py-24 bg-accent-dark/30" id="skills">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl font-bold text-slate-100">Technical Expertise</h2>
-                    <div class="h-1 w-20 bg-primary mx-auto mt-4"></div>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                    <div class="glow-card bg-surface-dark/50 p-6 rounded-xl border border-white/5">
-                        <div class="flex items-center gap-3 mb-6 text-primary">
-                            <span class="material-symbols-outlined">hub</span>
-                            <h3 class="font-bold uppercase tracking-widest text-xs">Architecture</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">TOGAF</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">Microservices</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">Event
-                                Driven</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">Serverless</span>
-                        </div>
-                    </div>
-                    <div class="glow-card bg-surface-dark/50 p-6 rounded-xl border border-white/5">
-                        <div class="flex items-center gap-3 mb-6 text-primary">
-                            <span class="material-symbols-outlined">cloud</span>
-                            <h3 class="font-bold uppercase tracking-widest text-xs">Cloud &amp; Devops</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">AWS</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">GCP</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">Kubernetes</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">Terraform</span>
-                        </div>
-                    </div>
-                    <div class="glow-card bg-surface-dark/50 p-6 rounded-xl border border-white/5">
-                        <div class="flex items-center gap-3 mb-6 text-primary">
-                            <span class="material-symbols-outlined">terminal</span>
-                            <h3 class="font-bold uppercase tracking-widest text-xs">Languages</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">Java</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">Spring
-                                Boot</span>
-                        </div>
-                    </div>
-                    <div class="glow-card bg-surface-dark/50 p-6 rounded-xl border border-white/5">
-                        <div class="flex items-center gap-3 mb-6 text-primary">
-                            <span class="material-symbols-outlined">payments</span>
-                            <h3 class="font-bold uppercase tracking-widest text-xs">Integration</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">MuleSoft</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">SWIFT</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">ISO
-                                20022</span>
-                            <span
-                                class="px-3 py-1 bg-accent-dark text-slate-300 text-xs rounded border border-white/10">gpi</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="py-24 bg-background-dark" id="experience">
-            <div class="max-w-7xl mx-auto px-6">
-                <h2 class="text-3xl font-bold text-slate-100 flex items-center gap-4 mb-16">
-                    Professional Journey
-                </h2>
-                <div class="relative pl-8 md:pl-0">
-                    <div class="absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-primary/20 md:-translate-x-1/2">
-                    </div>
-                    <div class="relative mb-16 md:flex md:justify-between items-start group">
-                        <div class="hidden md:block w-[45%]"></div>
-                        <div
-                            class="absolute left-[-32px] md:left-1/2 top-6 w-4 h-4 rounded-full bg-background-dark border-2 border-primary group-hover:bg-primary transition-colors md:-translate-x-1/2 z-10">
-                        </div>
-                        <div
-                            class="w-full md:w-[45%] bg-surface-dark p-6 rounded-xl border border-white/5 hover:border-primary/20 transition-all shadow-xl relative overflow-hidden">
-                            <div class="flex items-center justify-between mb-4">
-                                <div class="flex items-center gap-3">
-                                    <div
-                                        class="bg-white p-1.5 rounded w-12 h-12 flex items-center justify-center shrink-0">
-                                        <img alt="Deutsche Bank" class="w-full h-auto object-contain"
-                                            src="images/deutsche-bank-logo.png" />
-                                    </div>
-                                    <div>
-                                        <h3 class="text-xl font-bold text-slate-100">Deutsche Bank</h3>
-                                        <p class="text-xs text-slate-500 font-mono">Jan 2025 - Present</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="relative pl-6 border-l border-primary/20 space-y-6">
-                                <div class="relative">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-primary">
-                                    </div>
-                                    <h4 class="text-primary text-sm font-bold uppercase tracking-wider">Director</h4>
-                                    <p class="text-slate-400 text-sm mt-2">Lead Delivery Engineer for Market Risk &
-                                        Treasury Risk function. Managing engineering deliveries for risk assessment and
-                                        financial reporting in Investment Banking.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="relative mb-16 md:flex md:flex-row-reverse md:justify-between items-start group">
-                        <div class="hidden md:block w-[45%]"></div>
-                        <div
-                            class="absolute left-[-32px] md:left-1/2 top-6 w-4 h-4 rounded-full bg-background-dark border-2 border-primary group-hover:bg-primary transition-colors md:-translate-x-1/2 z-10">
-                        </div>
-                        <div
-                            class="w-full md:w-[45%] bg-surface-dark p-6 rounded-xl border border-white/5 hover:border-primary/20 transition-all shadow-xl">
-                            <div class="flex items-center justify-between mb-6">
-                                <div class="flex items-center gap-3">
-                                    <div
-                                        class="bg-white p-1.5 rounded w-12 h-12 flex items-center justify-center shrink-0">
-                                        <img alt="Citibank" class="w-full h-auto object-contain"
-                                            src="images/citi-logo.png" />
-                                    </div>
-                                    <div>
-                                        <h3 class="text-xl font-bold text-slate-100">Citi</h3>
-                                        <p class="text-xs text-slate-500 font-mono">3 yrs 10 mos</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="relative pl-6 border-l border-primary/20 space-y-8">
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-secondary-gold group-hover/role:bg-secondary-gold transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Senior Vice President</h4>
-                                    <span class="text-xs font-mono text-slate-500 block mb-2">Aug 2023 - Dec
-                                        2024</span>
-                                    <p class="text-slate-400 text-sm">CitiDirect entitlements modernization to OAuth
-                                        2.0. Championed Developer Portal & Sandbox for client onboarding.</p>
-                                </div>
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-slate-500 group-hover/role:border-primary transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Vice President
-                                        <a href="https://www.citigroup.com/global/insights/citiconnect-api"
-                                            target="_blank"
-                                            class="text-primary/60 hover:text-primary ml-1 inline-block align-middle"><span
-                                                class="material-symbols-outlined text-[14px]">open_in_new</span></a>
-                                    </h4>
-                                    <span class="text-xs font-mono text-slate-500 block mb-2">Mar 2021 - Jul 2023</span>
-                                    <p class="text-slate-400 text-sm">CitiConnect® API Channel (110+ members, 90+
-                                        countries). Designed award-winning Express Payments platform.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="relative md:flex md:justify-between items-start group">
-                        <div class="hidden md:block w-[45%]"></div>
-                        <div
-                            class="absolute left-[-32px] md:left-1/2 top-6 w-4 h-4 rounded-full bg-background-dark border-2 border-primary group-hover:bg-primary transition-colors md:-translate-x-1/2 z-10">
-                        </div>
-                        <div
-                            class="w-full md:w-[45%] bg-surface-dark p-6 rounded-xl border border-white/5 hover:border-primary/20 transition-all shadow-xl">
-                            <div class="flex items-center justify-between mb-6">
-                                <div class="flex items-center gap-3">
-                                    <div
-                                        class="bg-white p-1.5 rounded w-12 h-12 flex items-center justify-center shrink-0">
-                                        <img alt="HSBC" class="w-full h-auto object-contain"
-                                            src="images/hsbc-logo.png" />
-                                    </div>
-                                    <div>
-                                        <h3 class="text-xl font-bold text-slate-100">HSBC</h3>
-                                        <p class="text-xs text-slate-500 font-mono">12 yrs 8 mos</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="relative pl-6 border-l border-primary/20 space-y-6">
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-secondary-gold group-hover/role:bg-secondary-gold transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">API Delivery Lead</h4>
-                                    <span class="text-xs font-mono text-slate-400 block mb-2">Nov 2019 - Oct 2020</span>
-                                    <p class="text-slate-400 text-sm">Retail bank API delivery at HSBC USA, Arlington
-                                        Heights.</p>
-                                </div>
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-slate-500 group-hover/role:border-primary transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Senior Architect</h4>
-                                    <span class="text-xs font-mono text-slate-400 block mb-2">Sep 2017 - Oct 2019</span>
-                                    <p class="text-slate-400 text-sm">SWIFT GPI payment tracking for global corporate
-                                        customers. Designed Mobile Banking APIs for HSBC Retail.</p>
-                                </div>
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-slate-500 group-hover/role:border-primary transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Engineering Consultant
-                                        <a href="https://www.business.hsbc.ae/en-gb/products/hsbcnet-track-payments"
-                                            target="_blank"
-                                            class="text-primary/60 hover:text-primary ml-1 inline-block align-middle"><span
-                                                class="material-symbols-outlined text-[14px]">open_in_new</span></a>
-                                    </h4>
-                                    <span class="text-xs font-mono text-slate-400 block mb-2">Aug 2017 - Feb 2018</span>
-                                    <p class="text-slate-400 text-sm">HSBCnet Track Payments using MuleSoft & PCF. API
-                                        Governance Lead for corporate banking APIs.</p>
-                                </div>
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-slate-500 group-hover/role:border-primary transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Consultant Specialist</h4>
-                                    <span class="text-xs font-mono text-slate-400 block mb-2">Mar 2014 - Aug 2017</span>
-                                    <p class="text-slate-400 text-sm">Beneficiary Management module with OTP & Smart
-                                        Card auth. Exception Management (Lockbox) solutions.</p>
-                                </div>
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-slate-500 group-hover/role:border-primary transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Senior Software Engineer</h4>
-                                    <span class="text-xs font-mono text-slate-400 block mb-2">Mar 2011 - Feb 2014</span>
-                                    <p class="text-slate-400 text-sm">Account Opening & Maintenance — built reusable
-                                        document upload module.</p>
-                                </div>
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-slate-500 group-hover/role:border-primary transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Onsite Coordinator</h4>
-                                    <span class="text-xs font-mono text-slate-400 block mb-2">Mar 2013 - Dec 2013</span>
-                                    <p class="text-slate-400 text-sm">HSBCnet-Pershing SSO integration using SAML & PKI
-                                        frameworks.</p>
-                                </div>
-                                <div class="relative group/role">
-                                    <div
-                                        class="absolute -left-[29px] top-1.5 w-3 h-3 rounded-full bg-surface-dark border-2 border-slate-500 group-hover/role:border-primary transition-colors">
-                                    </div>
-                                    <h4 class="text-slate-200 text-sm font-bold">Software Engineer</h4>
-                                    <span class="text-xs font-mono text-slate-400 block mb-2">Mar 2008 - Feb 2011</span>
-                                    <p class="text-slate-400 text-sm">Core HSBCnet platform development — payments,
-                                        beneficiaries & corporate banking features.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="py-24 bg-accent-dark/20" id="projects">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+        <!-- 02 / TECHNICAL EXPERTISE -->
+        <section id="skills" class="py-16 md:py-24 border-b border-rule">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
                     <div>
-                        <h2 class="text-3xl font-bold text-slate-100 flex items-center gap-4">
+                        <p class="jm-eyebrow mb-3">02 / Capabilities</p>
+                        <h2 class="font-display font-bold text-3xl md:text-4xl text-ink tracking-[-0.02em] leading-[1.1]">
+                            Technical Expertise
+                        </h2>
+                    </div>
+                    <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+                        Core stack · Financial systems
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="jm-card p-6">
+                        <div class="flex items-center gap-2.5 mb-5 text-accent-text">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3" /><circle cx="19" cy="5" r="2" /><circle cx="5" cy="5" r="2" /><circle cx="19" cy="19" r="2" /><circle cx="5" cy="19" r="2" /><path d="M14.12 9.88 17.5 6.5M9.88 9.88 6.5 6.5M14.12 14.12 17.5 17.5M9.88 14.12 6.5 17.5" /></svg>
+                            <h3 class="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-ink">Architecture</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="jm-chip">TOGAF</span>
+                            <span class="jm-chip">Microservices</span>
+                            <span class="jm-chip">Event-Driven</span>
+                            <span class="jm-chip">Serverless</span>
+                        </div>
+                    </div>
+
+                    <div class="jm-card p-6">
+                        <div class="flex items-center gap-2.5 mb-5 text-accent-text">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></svg>
+                            <h3 class="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-ink">Cloud &amp; DevOps</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="jm-chip">AWS</span>
+                            <span class="jm-chip">GCP</span>
+                            <span class="jm-chip">Kubernetes</span>
+                            <span class="jm-chip">Terraform</span>
+                        </div>
+                    </div>
+
+                    <div class="jm-card p-6">
+                        <div class="flex items-center gap-2.5 mb-5 text-accent-text">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6M12 19h8" /></svg>
+                            <h3 class="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-ink">Languages</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="jm-chip">Java</span>
+                            <span class="jm-chip">Spring Boot</span>
+                        </div>
+                    </div>
+
+                    <div class="jm-card p-6">
+                        <div class="flex items-center gap-2.5 mb-5 text-accent-text">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" /><path d="M2 10h20" /></svg>
+                            <h3 class="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-ink">Integration</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="jm-chip">MuleSoft</span>
+                            <span class="jm-chip">SWIFT</span>
+                            <span class="jm-chip">ISO 20022</span>
+                            <span class="jm-chip">gpi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 / PROFESSIONAL JOURNEY (Asymmetric Editorial Route Log) -->
+        <section id="experience" class="py-16 md:py-24 border-b border-rule">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8">
+                <div class="mb-12">
+                    <p class="jm-eyebrow mb-3">03 / Route Log</p>
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-ink tracking-[-0.02em] leading-[1.1]">
+                        Professional Journey
+                    </h2>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- Deutsche Bank -->
+                    <article class="jm-card p-6 md:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+                        <div class="md:col-span-4 flex items-start gap-4">
+                            <div class="jm-logo-well w-12 h-12 rounded-panel p-1.5 flex items-center justify-center shrink-0">
+                                <img alt="Deutsche Bank logo" class="w-full h-auto object-contain"
+                                    src="images/deutsche-bank-logo.png" loading="lazy" />
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <h3 class="font-display font-bold text-xl text-ink">Deutsche Bank</h3>
+                                    <span class="w-2 h-2 rounded-full bg-jm-accent" title="Current role" aria-label="Current role"></span>
+                                </div>
+                                <p class="font-mono text-xs text-muted tabular-nums mt-1">Jan 2025 – Present</p>
+                            </div>
+                        </div>
+                        <div class="md:col-span-8 md:border-l md:border-rule md:pl-8">
+                            <h4 class="font-display font-bold text-lg text-ink">Director</h4>
+                            <p class="text-[15px] leading-[1.65] text-muted mt-2 max-w-[65ch]">
+                                Lead Delivery Engineer for Market Risk &amp; Treasury Risk function. Managing
+                                engineering deliveries for risk assessment and financial reporting in Investment Banking.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Citi -->
+                    <article class="jm-card p-6 md:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+                        <div class="md:col-span-4 flex items-start gap-4">
+                            <div class="jm-logo-well w-12 h-12 rounded-panel p-1.5 flex items-center justify-center shrink-0">
+                                <img alt="Citi logo" class="w-full h-auto object-contain"
+                                    src="images/citi-logo.png" loading="lazy" />
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-xl text-ink">Citi</h3>
+                                <p class="font-mono text-xs text-muted tabular-nums mt-1">3 yrs 10 mos</p>
+                            </div>
+                        </div>
+                        <div class="md:col-span-8 md:border-l md:border-rule md:pl-8 space-y-6">
+                            <div>
+                                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                    <h4 class="font-display font-bold text-lg text-ink">Senior Vice President</h4>
+                                    <span class="font-mono text-[11px] text-muted tabular-nums">Aug 2023 – Dec 2024</span>
+                                </div>
+                                <p class="text-[15px] leading-[1.65] text-muted mt-1.5 max-w-[65ch]">
+                                    CitiDirect entitlements modernization to OAuth 2.0. Championed Developer Portal &amp;
+                                    Sandbox for client onboarding.
+                                </p>
+                            </div>
+                            <div class="pt-5 border-t border-rule">
+                                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                    <h4 class="font-display font-bold text-lg text-ink inline-flex items-center gap-1.5">
+                                        Vice President
+                                        <a href="https://www.citigroup.com/global/insights/citiconnect-api"
+                                            target="_blank" rel="noopener noreferrer"
+                                            aria-label="CitiConnect API insights"
+                                            class="text-accent-text hover:opacity-80 inline-flex items-center">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" /></svg>
+                                        </a>
+                                    </h4>
+                                    <span class="font-mono text-[11px] text-muted tabular-nums">Mar 2021 – Jul 2023</span>
+                                </div>
+                                <p class="text-[15px] leading-[1.65] text-muted mt-1.5 max-w-[65ch]">
+                                    CitiConnect&reg; API Channel (110+ members, 90+ countries). Designed award-winning
+                                    Express Payments platform.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- HSBC -->
+                    <article class="jm-card p-6 md:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+                        <div class="md:col-span-4 flex items-start gap-4">
+                            <div class="jm-logo-well w-12 h-12 rounded-panel p-1.5 flex items-center justify-center shrink-0">
+                                <img alt="HSBC logo" class="w-full h-auto object-contain"
+                                    src="images/hsbc-logo.png" loading="lazy" />
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-xl text-ink">HSBC</h3>
+                                <p class="font-mono text-xs text-muted tabular-nums mt-1">12 yrs 8 mos</p>
+                            </div>
+                        </div>
+                        <div class="md:col-span-8 md:border-l md:border-rule md:pl-8">
+                            <div class="divide-y divide-rule">
+                                <div class="pb-4">
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h4 class="font-display font-bold text-base text-ink">API Delivery Lead</h4>
+                                        <span class="font-mono text-[11px] text-muted tabular-nums">Nov 2019 – Oct 2020</span>
+                                    </div>
+                                    <p class="text-[15px] leading-[1.6] text-muted mt-1">
+                                        Retail bank API delivery at HSBC USA, Arlington Heights.
+                                    </p>
+                                </div>
+                                <div class="py-4">
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h4 class="font-display font-bold text-base text-ink">Senior Architect</h4>
+                                        <span class="font-mono text-[11px] text-muted tabular-nums">Sep 2017 – Oct 2019</span>
+                                    </div>
+                                    <p class="text-[15px] leading-[1.6] text-muted mt-1">
+                                        SWIFT GPI payment tracking for global corporate customers. Designed Mobile
+                                        Banking APIs for HSBC Retail.
+                                    </p>
+                                </div>
+                                <div class="py-4">
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h4 class="font-display font-bold text-base text-ink inline-flex items-center gap-1.5">
+                                            Engineering Consultant
+                                            <a href="https://www.business.hsbc.ae/en-gb/products/hsbcnet-track-payments"
+                                                target="_blank" rel="noopener noreferrer"
+                                                aria-label="HSBCnet Track Payments product page"
+                                                class="text-accent-text hover:opacity-80 inline-flex items-center">
+                                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" /></svg>
+                                            </a>
+                                        </h4>
+                                        <span class="font-mono text-[11px] text-muted tabular-nums">Aug 2017 – Feb 2018</span>
+                                    </div>
+                                    <p class="text-[15px] leading-[1.6] text-muted mt-1">
+                                        HSBCnet Track Payments using MuleSoft &amp; PCF. API Governance Lead for
+                                        corporate banking APIs.
+                                    </p>
+                                </div>
+                                <div class="py-4">
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h4 class="font-display font-bold text-base text-ink">Consultant Specialist</h4>
+                                        <span class="font-mono text-[11px] text-muted tabular-nums">Mar 2014 – Aug 2017</span>
+                                    </div>
+                                    <p class="text-[15px] leading-[1.6] text-muted mt-1">
+                                        Beneficiary Management module with OTP &amp; Smart Card auth. Exception
+                                        Management (Lockbox) solutions.
+                                    </p>
+                                </div>
+                                <div class="py-4">
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h4 class="font-display font-bold text-base text-ink">Senior Software Engineer</h4>
+                                        <span class="font-mono text-[11px] text-muted tabular-nums">Mar 2011 – Feb 2014</span>
+                                    </div>
+                                    <p class="text-[15px] leading-[1.6] text-muted mt-1">
+                                        Account Opening &amp; Maintenance — built reusable document upload module.
+                                    </p>
+                                </div>
+                                <div class="py-4">
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h4 class="font-display font-bold text-base text-ink">Onsite Coordinator</h4>
+                                        <span class="font-mono text-[11px] text-muted tabular-nums">Mar 2013 – Dec 2013</span>
+                                    </div>
+                                    <p class="text-[15px] leading-[1.6] text-muted mt-1">
+                                        HSBCnet–Pershing SSO integration using SAML &amp; PKI frameworks.
+                                    </p>
+                                </div>
+                                <div class="pt-4">
+                                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                                        <h4 class="font-display font-bold text-base text-ink">Software Engineer</h4>
+                                        <span class="font-mono text-[11px] text-muted tabular-nums">Mar 2008 – Feb 2011</span>
+                                    </div>
+                                    <p class="text-[15px] leading-[1.6] text-muted mt-1">
+                                        Core HSBCnet platform development — payments, beneficiaries &amp; corporate
+                                        banking features.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 / HIGH-IMPACT PROJECTS -->
+        <section id="projects" class="py-16 md:py-24 border-b border-rule">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                    <div>
+                        <p class="jm-eyebrow mb-3">04 / Built Systems</p>
+                        <h2 class="font-display font-bold text-3xl md:text-4xl text-ink tracking-[-0.02em] leading-[1.1]">
                             High-Impact Projects
                         </h2>
                     </div>
+                    <p class="font-mono text-[11px] uppercase tracking-[0.1em] text-muted">
+                        Selected institutional platforms
+                    </p>
                 </div>
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                    <div
-                        class="group relative bg-surface-dark rounded-2xl overflow-hidden border border-white/5 hover:border-primary/30 transition-all shadow-2xl">
-                        <div
-                            class="aspect-video bg-gradient-to-br from-primary/20 to-accent-dark flex items-center justify-center relative">
-                            <div class="absolute inset-0 blueprint-bg opacity-30"></div>
-                            <div
-                                class="bg-white/90 p-4 rounded-xl w-32 h-32 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                                <img alt="HSBC Logo" class="w-full h-auto object-contain" src="images/hsbc-logo.png" />
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- HSBCnet Track Payments -->
+                    <article class="jm-card overflow-hidden flex flex-col">
+                        <div class="bg-recessed border-b border-rule p-6 flex items-center justify-between gap-4">
+                            <div class="jm-logo-well w-16 h-16 rounded-panel p-2 flex items-center justify-center shrink-0">
+                                <img alt="HSBC logo" class="w-full h-auto object-contain"
+                                    src="images/hsbc-logo.png" loading="lazy" />
                             </div>
-                            <div class="absolute bottom-4 left-4 flex gap-2">
-                                <span
-                                    class="px-2 py-1 bg-background-dark/80 text-[10px] text-primary rounded font-mono">HSBC</span>
-                                <span
-                                    class="px-2 py-1 bg-background-dark/80 text-[10px] text-primary rounded font-mono">GLOBAL</span>
+                            <div class="flex items-center gap-2">
+                                <span class="jm-chip">HSBC</span>
+                                <span class="jm-chip">GLOBAL</span>
                             </div>
                         </div>
-                        <div class="p-8">
-                            <h3
-                                class="text-2xl font-bold text-slate-100 mb-2 group-hover:text-primary transition-colors">
-                                HSBCnet Track Payments</h3>
-                            <p class="text-slate-400 text-sm mb-6">Designed a real-time tracking engine for high-value
-                                cross-border payments, providing transparency for corporate treasurers globally.</p>
-                            <div class="grid grid-cols-2 gap-4 mb-6">
-                                <div class="bg-accent-dark/40 p-3 rounded border border-primary/10">
-                                    <div class="text-secondary-gold font-bold text-lg">99.99%</div>
-                                    <div class="text-[10px] uppercase text-slate-500 tracking-wider">Uptime Reliability
-                                    </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <h3 class="font-display font-bold text-2xl text-ink tracking-[-0.01em] mb-3">
+                                HSBCnet Track Payments
+                            </h3>
+                            <p class="text-[15px] leading-[1.65] text-muted mb-6">
+                                Designed a real-time tracking engine for high-value cross-border payments, providing
+                                transparency for corporate treasurers globally.
+                            </p>
+                            <dl class="grid grid-cols-2 gap-3 mb-6">
+                                <div class="bg-recessed border border-rule rounded-panel p-3.5">
+                                    <dd class="font-display font-bold text-xl text-ink tabular-nums">99.99%</dd>
+                                    <dt class="font-mono text-[10px] uppercase tracking-[0.1em] text-muted mt-0.5">
+                                        Uptime Reliability
+                                    </dt>
                                 </div>
-                                <div class="bg-accent-dark/40 p-3 rounded border border-primary/10">
-                                    <div class="text-secondary-gold font-bold text-lg">Real-time</div>
-                                    <div class="text-[10px] uppercase text-slate-500 tracking-wider">Visibility Status
-                                    </div>
+                                <div class="bg-recessed border border-rule rounded-panel p-3.5">
+                                    <dd class="font-display font-bold text-xl text-ink">Real-time</dd>
+                                    <dt class="font-mono text-[10px] uppercase tracking-[0.1em] text-muted mt-0.5">
+                                        Visibility Status
+                                    </dt>
                                 </div>
-                            </div>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="text-xs font-mono text-slate-500">#Java</span>
-                                <span class="text-xs font-mono text-slate-500">#MuleSoft</span>
-                                <span class="text-xs font-mono text-slate-500">#SWIFT_gpi</span>
-                                <span class="text-xs font-mono text-slate-500">#SpringCloud</span>
+                            </dl>
+                            <div class="flex flex-wrap gap-2 mb-7">
+                                <span class="jm-chip">#Java</span>
+                                <span class="jm-chip">#MuleSoft</span>
+                                <span class="jm-chip">#SWIFT_gpi</span>
+                                <span class="jm-chip">#SpringCloud</span>
                             </div>
                             <a href="https://www.business.hsbc.ae/en-gb/products/hsbcnet-track-payments" target="_blank"
-                                class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary text-sm font-bold rounded-lg hover:bg-primary/20 transition-all border border-primary/20">
-                                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                                rel="noopener noreferrer"
+                                class="jm-btn-secondary h-11 px-4 mt-auto w-fit inline-flex items-center gap-2 text-sm">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" /></svg>
                                 View Product Page
                             </a>
                         </div>
-                    </div>
-                    <div
-                        class="group relative bg-surface-dark rounded-2xl overflow-hidden border border-white/5 hover:border-primary/30 transition-all shadow-2xl">
-                        <div
-                            class="aspect-video bg-gradient-to-br from-secondary-gold/20 to-accent-dark flex items-center justify-center relative">
-                            <div class="absolute inset-0 blueprint-bg opacity-30"></div>
-                            <div
-                                class="bg-white/90 p-4 rounded-xl w-32 h-32 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                                <img alt="Citi Logo" class="w-full h-auto object-contain" src="images/citi-logo.png" />
+                    </article>
+
+                    <!-- CitiConnect Global API -->
+                    <article class="jm-card overflow-hidden flex flex-col">
+                        <div class="bg-recessed border-b border-rule p-6 flex items-center justify-between gap-4">
+                            <div class="jm-logo-well w-16 h-16 rounded-panel p-2 flex items-center justify-center shrink-0">
+                                <img alt="Citi logo" class="w-full h-auto object-contain"
+                                    src="images/citi-logo.png" loading="lazy" />
                             </div>
-                            <div class="absolute bottom-4 left-4 flex gap-2">
-                                <span
-                                    class="px-2 py-1 bg-background-dark/80 text-[10px] text-secondary-gold rounded font-mono">CITI</span>
-                                <span
-                                    class="px-2 py-1 bg-background-dark/80 text-[10px] text-secondary-gold rounded font-mono">FINTECH</span>
+                            <div class="flex items-center gap-2">
+                                <span class="jm-chip">CITI</span>
+                                <span class="jm-chip">FINTECH</span>
                             </div>
                         </div>
-                        <div class="p-8">
-                            <h3
-                                class="text-2xl font-bold text-slate-100 mb-2 group-hover:text-secondary-gold transition-colors">
-                                CitiConnect Global API</h3>
-                            <p class="text-slate-400 text-sm mb-6">Architected the institutional API ecosystem enabling
-                                automated cash management and liquidity services via secure endpoints.</p>
-                            <div class="grid grid-cols-2 gap-4 mb-6">
-                                <div class="bg-accent-dark/40 p-3 rounded border border-secondary-gold/10">
-                                    <div class="text-primary font-bold text-lg">50M+</div>
-                                    <div class="text-[10px] uppercase text-slate-500 tracking-wider">Daily API Calls
-                                    </div>
+                        <div class="p-6 md:p-8 flex flex-col flex-grow">
+                            <h3 class="font-display font-bold text-2xl text-ink tracking-[-0.01em] mb-3">
+                                CitiConnect Global API
+                            </h3>
+                            <p class="text-[15px] leading-[1.65] text-muted mb-6">
+                                Architected the institutional API ecosystem enabling automated cash management and
+                                liquidity services via secure endpoints.
+                            </p>
+                            <dl class="grid grid-cols-2 gap-3 mb-6">
+                                <div class="bg-recessed border border-rule rounded-panel p-3.5">
+                                    <dd class="font-display font-bold text-xl text-ink tabular-nums">50M+</dd>
+                                    <dt class="font-mono text-[10px] uppercase tracking-[0.1em] text-muted mt-0.5">
+                                        Daily API Calls
+                                    </dt>
                                 </div>
-                                <div class="bg-accent-dark/40 p-3 rounded border border-secondary-gold/10">
-                                    <div class="text-primary font-bold text-lg">Sub-100ms</div>
-                                    <div class="text-[10px] uppercase text-slate-500 tracking-wider">Response Latency
-                                    </div>
+                                <div class="bg-recessed border border-rule rounded-panel p-3.5">
+                                    <dd class="font-display font-bold text-xl text-ink tabular-nums">Sub-100ms</dd>
+                                    <dt class="font-mono text-[10px] uppercase tracking-[0.1em] text-muted mt-0.5">
+                                        Response Latency
+                                    </dt>
                                 </div>
-                            </div>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="text-xs font-mono text-slate-500">#AWS</span>
-                                <span class="text-xs font-mono text-slate-500">#Kubernetes</span>
-                                <span class="text-xs font-mono text-slate-500">#OIDC</span>
-                                <span class="text-xs font-mono text-slate-500">#Microservices</span>
+                            </dl>
+                            <div class="flex flex-wrap gap-2 mb-7">
+                                <span class="jm-chip">#AWS</span>
+                                <span class="jm-chip">#Kubernetes</span>
+                                <span class="jm-chip">#OIDC</span>
+                                <span class="jm-chip">#Microservices</span>
                             </div>
                             <a href="https://www.citigroup.com/global/insights/citiconnect-api" target="_blank"
-                                class="inline-flex items-center gap-2 px-4 py-2 bg-secondary-gold/10 text-secondary-gold text-sm font-bold rounded-lg hover:bg-secondary-gold/20 transition-all border border-secondary-gold/20">
-                                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                                rel="noopener noreferrer"
+                                class="jm-btn-secondary h-11 px-4 mt-auto w-fit inline-flex items-center gap-2 text-sm">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" /></svg>
                                 View Product Page
                             </a>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
-        <section class="py-24 bg-background-dark">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="text-center mb-12">
-                    <h3 class="text-sm font-mono text-primary uppercase tracking-[0.2em] mb-4">Professional
-                        Credentialing</h3>
-                    <h2 class="text-3xl font-bold text-slate-100">Certified Excellence</h2>
+
+        <!-- 05 / CREDENTIALS -->
+        <section id="credentials" class="py-16 md:py-24 border-b border-rule overflow-hidden">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8 mb-10">
+                <p class="jm-eyebrow mb-3">05 / Credentials</p>
+                <h2 class="font-display font-bold text-3xl md:text-4xl text-ink tracking-[-0.02em] leading-[1.1]">
+                    Certified Excellence
+                </h2>
+            </div>
+
+            <div class="relative w-full">
+                <div class="jm-marquee-fade-left absolute left-0 top-0 bottom-0 w-10 md:w-24 z-10 pointer-events-none" aria-hidden="true"></div>
+                <div class="jm-marquee-fade-right absolute right-0 top-0 bottom-0 w-10 md:w-24 z-10 pointer-events-none" aria-hidden="true"></div>
+
+                <div class="jm-marquee-wrap w-full py-6 focus-visible:outline-offset-[-2px]" role="region" aria-label="Certifications" tabindex="0">
+                <div class="flex w-max gap-5 jm-marquee-track">
+                    <!-- Set 1 -->
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-terraform.png" width="96" height="96"
+                                alt="Build Infrastructure with Terraform on Google Cloud Skill Badge"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Build Infrastructure with Terraform</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-load-balancing.png" width="96" height="96"
+                                alt="Implement Load Balancing on Compute Engine Skill Badge"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Implement Load Balancing</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Compute Engine</span>
+                    </div>
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-network.png" width="96" height="96"
+                                alt="Develop Your Google Cloud Network Skill Badge"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Develop Your GC Network</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-kubernetes.png" width="96" height="96"
+                                alt="Deploy Kubernetes Applications on Google Cloud Skill Badge"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Deploy Kubernetes Apps</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-security.png" width="96" height="96"
+                                alt="Implement Cloud Security Fundamentals on Google Cloud Skill Badge"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Implement Cloud Security</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-secure-network.png" width="96" height="96"
+                                alt="Build a Secure Google Cloud Network Skill Badge"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Build Secure GC Network</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-app-dev.png" width="96" height="96"
+                                alt="Set Up an App Dev Environment on Google Cloud Skill Badge"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Set Up App Dev Env.</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/togaf-9.png" width="96" height="96"
+                                alt="The Open Group Certified: TOGAF 9 Certified"
+                                class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">TOGAF&reg; 9 Certified</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">The Open Group</span>
+                    </div>
+
+                    <!-- Set 2 (Visual loop duplicate, hidden from assistive tech) -->
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-terraform.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Build Infrastructure with Terraform</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-load-balancing.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Implement Load Balancing</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Compute Engine</span>
+                    </div>
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-network.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Develop Your GC Network</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-kubernetes.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Deploy Kubernetes Apps</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-security.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Implement Cloud Security</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-secure-network.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Build Secure GC Network</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/gcp-app-dev.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">Set Up App Dev Env.</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">Google Cloud</span>
+                    </div>
+                    <div aria-hidden="true" class="shrink-0 w-56 sm:w-60 jm-card p-5 flex flex-col items-center text-center">
+                        <div class="h-24 w-24 mb-4 flex items-center justify-center p-1">
+                            <img src="images/credly/togaf-9.png" width="96" height="96" alt="" class="w-full h-full object-contain" loading="lazy" />
+                        </div>
+                        <span class="font-display font-semibold text-ink text-sm leading-snug min-h-[2.4rem]">TOGAF&reg; 9 Certified</span>
+                        <span class="font-mono text-[10px] text-accent-text mt-2 uppercase tracking-[0.1em]">The Open Group</span>
+                    </div>
                 </div>
-                <div class="relative overflow-hidden w-full pb-8 pt-4">
-                    <div
-                        class="absolute left-0 top-0 bottom-0 w-12 md:w-24 bg-gradient-to-r from-background-dark to-transparent z-10 pointer-events-none">
-                    </div>
-                    <div
-                        class="absolute right-0 top-0 bottom-0 w-12 md:w-24 bg-gradient-to-l from-background-dark to-transparent z-10 pointer-events-none">
-                    </div>
-
-                    <div class="flex w-max gap-6 animate-scroll-infinite hover:[animation-play-state:paused]">
-                        <!-- SET 1 -->
-                        <!-- Badge 1 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/b18154fb-9bd3-47e5-a6f1-554be512947d/image.png"
-                                    alt="Build Infrastructure with Terraform on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Build
-                                Infrastructure with Terraform</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 2 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/eea11cba-2a98-4bbe-bad2-447878dd34a2/image.png"
-                                    alt="Implement Load Balancing on Compute Engine Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span
-                                class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Implement
-                                Load Balancing</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Compute
-                                Engine</span>
-                        </div>
-                        <!-- Badge 3 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/b126c61c-4781-4f03-9b2b-062963003abf/image.png"
-                                    alt="Develop Your Google Cloud Network Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Develop
-                                Your
-                                GC Network</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 4 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/f0388a0c-130f-47cd-8750-d6357e907e58/image.png"
-                                    alt="Deploy Kubernetes Applications on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Deploy
-                                Kubernetes Apps</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 5 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/f1dbea96-0ef4-4857-bb85-3d208a82de10/image.png"
-                                    alt="Implement Cloud Security Fundamentals on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span
-                                class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Implement
-                                Cloud Security</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 6 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/e1131ae3-4a52-4af1-9801-b7853767cf79/image.png"
-                                    alt="Build a Secure Google Cloud Network Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Build
-                                Secure
-                                GC Network</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 7 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/42326d44-14ff-4eda-b9c5-7d8f12919253/image.png"
-                                    alt="Set Up an App Dev Environment on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Set Up
-                                App
-                                Dev Env.</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 8 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/24c75efb-9a99-47f7-ab6d-fcd359534c1e/badge-togaf9-certified.png"
-                                    alt="The Open Group Certified: TOGAF® 9 Certified"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(240,192,64,0.3)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">TOGAF® 9
-                                Certified</span>
-                            <span class="text-[10px] text-secondary-gold mt-2 uppercase tracking-wider font-mono">The
-                                Open
-                                Group</span>
-                        </div>
-
-                        <!-- SET 2 (Duplicated for infinite scroll illusion) -->
-                        <!-- Badge 1 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/b18154fb-9bd3-47e5-a6f1-554be512947d/image.png"
-                                    alt="Build Infrastructure with Terraform on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Build
-                                Infrastructure with Terraform</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 2 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/eea11cba-2a98-4bbe-bad2-447878dd34a2/image.png"
-                                    alt="Implement Load Balancing on Compute Engine Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span
-                                class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Implement
-                                Load Balancing</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Compute
-                                Engine</span>
-                        </div>
-                        <!-- Badge 3 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/b126c61c-4781-4f03-9b2b-062963003abf/image.png"
-                                    alt="Develop Your Google Cloud Network Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Develop
-                                Your
-                                GC Network</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 4 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/f0388a0c-130f-47cd-8750-d6357e907e58/image.png"
-                                    alt="Deploy Kubernetes Applications on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Deploy
-                                Kubernetes Apps</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 5 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/f1dbea96-0ef4-4857-bb85-3d208a82de10/image.png"
-                                    alt="Implement Cloud Security Fundamentals on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span
-                                class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Implement
-                                Cloud Security</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 6 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/e1131ae3-4a52-4af1-9801-b7853767cf79/image.png"
-                                    alt="Build a Secure Google Cloud Network Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Build
-                                Secure
-                                GC Network</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 7 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/42326d44-14ff-4eda-b9c5-7d8f12919253/image.png"
-                                    alt="Set Up an App Dev Environment on Google Cloud Skill Badge"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(37,244,195,0.2)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">Set Up
-                                App
-                                Dev Env.</span>
-                            <span class="text-[10px] text-primary mt-2 uppercase tracking-wider font-mono">Google
-                                Cloud</span>
-                        </div>
-                        <!-- Badge 8 -->
-                        <div
-                            class="shrink-0 w-56 md:w-64 flex flex-col items-center p-6 bg-surface-dark rounded-xl border border-white/5 hover:border-primary/50 transition-colors shadow-lg hover:-translate-y-2 transform duration-300">
-                            <div class="h-24 w-24 md:h-28 md:w-28 mb-4 flex items-center justify-center p-2">
-                                <img src="https://images.credly.com/images/24c75efb-9a99-47f7-ab6d-fcd359534c1e/badge-togaf9-certified.png"
-                                    alt="The Open Group Certified: TOGAF® 9 Certified"
-                                    class="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(240,192,64,0.3)]">
-                            </div>
-                            <span class="text-slate-100 font-bold text-sm text-center line-clamp-2 title-min-h">TOGAF® 9
-                                Certified</span>
-                            <span class="text-[10px] text-secondary-gold mt-2 uppercase tracking-wider font-mono">The
-                                Open
-                                Group</span>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
-        <section class="py-24 bg-accent-dark/30 relative">
-            <div class="absolute top-0 right-0 p-24 opacity-5 pointer-events-none">
-                <span class="material-symbols-outlined text-[300px]">format_quote</span>
-            </div>
-            <div class="max-w-7xl mx-auto px-6 relative z-10">
-                <h2 class="text-3xl font-bold text-slate-100 mb-16 text-center">Professional Endorsements</h2>
-                <div class="endorsement-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div
-                        class="endorsement-card glow-card bg-surface-dark p-8 rounded-2xl border border-primary/10 shadow-xl relative flex flex-col h-full transition-all">
-                        <div class="mb-6 flex-grow endorsement-text">
-                            <span class="material-symbols-outlined text-primary text-xl mb-2 block">format_quote</span>
-                            <p class="text-slate-300 italic text-sm leading-relaxed">
-                                "Jayraj has ability to design and implement cutting-edge technological solutions is
+
+        <!-- 06 / ENDORSEMENTS -->
+        <section id="endorsements" class="py-16 md:py-24 border-b border-rule">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8">
+                <div class="mb-12">
+                    <p class="jm-eyebrow mb-3">06 / Endorsements</p>
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-ink tracking-[-0.02em] leading-[1.1]">
+                        Professional Endorsements
+                    </h2>
+                </div>
+
+                <div class="endorsement-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-start">
+                    <article class="endorsement-card jm-card p-6 flex flex-col">
+                        <div class="endorsement-text mb-4">
+                            <span class="font-display text-3xl leading-none text-accent-text block mb-2" aria-hidden="true">&ldquo;</span>
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic">
+                                Jayraj has ability to design and implement cutting-edge technological solutions is
                                 truly transformative. It's clear that you approach every challenge with both technical
                                 expertise and a strategic mindset, ensuring that the architecture you create is not only
                                 robust and scalable but also forward-thinking.
                             </p>
-                            <p class="text-slate-300 italic text-sm leading-relaxed mt-3">
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic mt-3">
                                 One of the most impressive aspects of your work is the seamless integration of
                                 innovative technologies with existing infrastructure. You manage to blend complex
                                 systems in a way that drives efficiency, enhances performance, and future-proofs the
@@ -956,392 +965,547 @@
                                 technologies allows you to craft architectures that are both flexible and resilient,
                                 setting a strong foundation for long-term success.
                             </p>
-                            <p class="text-slate-300 italic text-sm leading-relaxed mt-3">
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic mt-3">
                                 The way you anticipate potential challenges and proactively design solutions
                                 demonstrates a level of foresight and strategic thinking that truly sets you apart. Your
                                 work consistently bridges the gap between business objectives and technical execution,
                                 ensuring that technology becomes a key enabler of organizational growth and
                                 transformation.
                             </p>
-                            <p class="text-slate-300 italic text-sm leading-relaxed mt-3">
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic mt-3">
                                 Overall, your contributions as a technology architect are forward-looking, impactful,
                                 and essential to driving innovation. Keep up the outstanding work and continue pushing
-                                the boundaries of what's possible through technology."
+                                the boundaries of what's possible through technology.
                             </p>
                         </div>
-                        <div class="flex items-center gap-4 mt-auto pt-6 border-t border-white/5">
+                        <button type="button" aria-expanded="false"
+                            class="expand-btn self-start font-mono text-[10px] uppercase tracking-[0.12em] text-accent-text mb-4 min-h-[32px] inline-flex items-center gap-1 hover:underline underline-offset-4">
+                            Read full note
+                        </button>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-rule mt-auto">
                             <img alt="Mahesh Salunkhe"
-                                class="h-12 w-12 rounded-full object-cover border border-primary/30"
-                                src="images/mahesh-salunkhe.jpeg" />
-                            <div>
-                                <h4 class="text-slate-100 font-bold text-sm">Mahesh Salunkhe</h4>
-                                <p class="text-[10px] text-slate-500 uppercase tracking-widest leading-tight">Director |
-                                    Head of Engineering</p>
+                                class="h-11 w-11 rounded-full object-cover border border-rule shrink-0"
+                                src="images/mahesh-salunkhe.jpeg" loading="lazy" />
+                            <div class="min-w-0">
+                                <h3 class="font-display font-bold text-ink text-sm truncate">Mahesh Salunkhe</h3>
+                                <p class="font-mono text-[10px] text-muted uppercase tracking-[0.06em] leading-snug">
+                                    Director | Head of Engineering
+                                </p>
                             </div>
                         </div>
-                    </div>
-                    <div
-                        class="endorsement-card glow-card bg-surface-dark p-8 rounded-2xl border border-primary/10 shadow-xl relative flex flex-col h-full transition-all">
-                        <div class="mb-6 flex-grow endorsement-text">
-                            <span class="material-symbols-outlined text-primary text-xl mb-2 block">format_quote</span>
-                            <p class="text-slate-300 italic text-sm leading-relaxed">
-                                "I had the pleasure of working closely with Jayraj, a highly skilled and certified
+                    </article>
+
+                    <article class="endorsement-card jm-card p-6 flex flex-col">
+                        <div class="endorsement-text mb-4">
+                            <span class="font-display text-3xl leading-none text-accent-text block mb-2" aria-hidden="true">&ldquo;</span>
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic">
+                                I had the pleasure of working closely with Jayraj, a highly skilled and certified
                                 software architect who consistently impressed me with his technical expertise and
                                 hands-on approach. His attention to detail is exceptional, ensuring that every aspect of
                                 a project is meticulously planned and executed.
                             </p>
-                            <p class="text-slate-300 italic text-sm leading-relaxed mt-3">
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic mt-3">
                                 What truly sets Jayraj apart is his ability to manage stakeholder communication
                                 effectively, whether technical or non-technical. He has a unique talent for translating
                                 complex technical concepts into easily understandable terms for all audiences, which has
                                 proven invaluable in various project phases.
                             </p>
-                            <p class="text-slate-300 italic text-sm leading-relaxed mt-3">
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic mt-3">
                                 Jayraj's focus on delivery is unparalleled. He is deeply committed to meeting deadlines
                                 without compromising on quality, ensuring timely and reliable project completion. His
                                 hands-on approach to technology ensures that he remains closely involved in every aspect
                                 of development, making him a truly well-rounded professional.
                             </p>
-                            <p class="text-slate-300 italic text-sm leading-relaxed mt-3">
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic mt-3">
                                 I highly recommend Jayraj to any team or organization looking for a top-tier architect
-                                who delivers results with precision and excellence."
+                                who delivers results with precision and excellence.
                             </p>
                         </div>
-                        <div class="flex items-center gap-4 mt-auto pt-6 border-t border-white/5">
+                        <button type="button" aria-expanded="false"
+                            class="expand-btn self-start font-mono text-[10px] uppercase tracking-[0.12em] text-accent-text mb-4 min-h-[32px] inline-flex items-center gap-1 hover:underline underline-offset-4">
+                            Read full note
+                        </button>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-rule mt-auto">
                             <img alt="Sabu Muttasseril"
-                                class="h-12 w-12 rounded-full object-cover border border-primary/30"
-                                src="images/sabu-muttasseril.jpeg" />
-                            <div>
-                                <h4 class="text-slate-100 font-bold text-sm">Sabu Muttasseril</h4>
-                                <p class="text-[10px] text-slate-500 uppercase tracking-widest leading-tight">Managing
-                                    Director, Payments</p>
+                                class="h-11 w-11 rounded-full object-cover border border-rule shrink-0"
+                                src="images/sabu-muttasseril.jpeg" loading="lazy" />
+                            <div class="min-w-0">
+                                <h3 class="font-display font-bold text-ink text-sm truncate">Sabu Muttasseril</h3>
+                                <p class="font-mono text-[10px] text-muted uppercase tracking-[0.06em] leading-snug">
+                                    Managing Director, Payments
+                                </p>
                             </div>
                         </div>
-                    </div>
-                    <div
-                        class="endorsement-card glow-card bg-surface-dark p-8 rounded-2xl border border-primary/10 shadow-xl relative flex flex-col h-full transition-all">
-                        <div class="mb-6 flex-grow endorsement-text">
-                            <span class="material-symbols-outlined text-primary text-xl mb-2 block">format_quote</span>
-                            <p class="text-slate-300 italic text-sm leading-relaxed">
-                                "Jayraj is a natural disruptor. - and I mean that in a good way!!- he constantly looks
+                    </article>
+
+                    <article class="endorsement-card jm-card p-6 flex flex-col">
+                        <div class="endorsement-text mb-4">
+                            <span class="font-display text-3xl leading-none text-accent-text block mb-2" aria-hidden="true">&ldquo;</span>
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic">
+                                Jayraj is a natural disruptor. - and I mean that in a good way!!- he constantly looks
                                 to improve, change and evolve his environment. He's passionate about technology but not
                                 for technologies sake. He sees the value that technology can bring to a business and is
                                 relentless in the pursuit of enablement. I have lost count of the amount of times Jay
                                 has taken a problem, broken it down and provided a pragmatic achievable solution, but
                                 what makes him a true gem, is that he will evangelise the idea, embedding it into the
-                                team, resulting in a far more successful outcome."
+                                team, resulting in a far more successful outcome.
                             </p>
                         </div>
-                        <div class="flex items-center gap-4 mt-auto pt-6 border-t border-white/5">
-                            <img alt="Joe Dance" class="h-12 w-12 rounded-full object-cover border border-primary/30"
-                                src="images/joe-dance.jpeg" />
-                            <div>
-                                <h4 class="text-slate-100 font-bold text-sm">Joe Dance</h4>
-                                <p class="text-[10px] text-slate-500 uppercase tracking-widest leading-tight">Director,
-                                    Programme Delivery</p>
+                        <button type="button" aria-expanded="false"
+                            class="expand-btn self-start font-mono text-[10px] uppercase tracking-[0.12em] text-accent-text mb-4 min-h-[32px] inline-flex items-center gap-1 hover:underline underline-offset-4">
+                            Read full note
+                        </button>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-rule mt-auto">
+                            <img alt="Joe Dance"
+                                class="h-11 w-11 rounded-full object-cover border border-rule shrink-0"
+                                src="images/joe-dance.jpeg" loading="lazy" />
+                            <div class="min-w-0">
+                                <h3 class="font-display font-bold text-ink text-sm truncate">Joe Dance</h3>
+                                <p class="font-mono text-[10px] text-muted uppercase tracking-[0.06em] leading-snug">
+                                    Director, Programme Delivery
+                                </p>
                             </div>
                         </div>
-                    </div>
-                    <div
-                        class="endorsement-card glow-card bg-surface-dark p-8 rounded-2xl border border-primary/10 shadow-xl relative flex flex-col h-full transition-all">
-                        <div class="mb-6 flex-grow endorsement-text">
-                            <span class="material-symbols-outlined text-primary text-xl mb-2 block">format_quote</span>
-                            <p class="text-slate-300 italic text-sm leading-relaxed">
-                                "Jayraj is one of the most technology savvy person i have met who not only have in-depth
+                    </article>
+
+                    <article class="endorsement-card jm-card p-6 flex flex-col">
+                        <div class="endorsement-text mb-4">
+                            <span class="font-display text-3xl leading-none text-accent-text block mb-2" aria-hidden="true">&ldquo;</span>
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic">
+                                Jayraj is one of the most technology savvy person i have met who not only have in-depth
                                 knowledge of the modern technologies but also likes to understand and find ways to work
                                 around legacy systems in order to modernize them while ensuring no impact to application
                                 availability and business functionality. Customer centric approach can be seen in his
                                 ways of working and that's why i would be glad to recommend him to be one of the best
-                                technologists in hsbc i have met."
+                                technologists in hsbc i have met.
                             </p>
                         </div>
-                        <div class="flex items-center gap-4 mt-auto pt-6 border-t border-white/5">
-                            <img alt="Rishi Sharma" class="h-12 w-12 rounded-full object-cover border border-primary/30"
-                                src="images/rishi-sharma.jpeg" />
-                            <div>
-                                <h4 class="text-slate-100 font-bold text-sm">Rishi Sharma</h4>
-                                <p class="text-[10px] text-slate-500 uppercase tracking-widest leading-tight">Software
-                                    Platform Architect</p>
+                        <button type="button" aria-expanded="false"
+                            class="expand-btn self-start font-mono text-[10px] uppercase tracking-[0.12em] text-accent-text mb-4 min-h-[32px] inline-flex items-center gap-1 hover:underline underline-offset-4">
+                            Read full note
+                        </button>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-rule mt-auto">
+                            <img alt="Rishi Sharma"
+                                class="h-11 w-11 rounded-full object-cover border border-rule shrink-0"
+                                src="images/rishi-sharma.jpeg" loading="lazy" />
+                            <div class="min-w-0">
+                                <h3 class="font-display font-bold text-ink text-sm truncate">Rishi Sharma</h3>
+                                <p class="font-mono text-[10px] text-muted uppercase tracking-[0.06em] leading-snug">
+                                    Software Platform Architect
+                                </p>
                             </div>
                         </div>
-                    </div>
-                    <div
-                        class="endorsement-card glow-card bg-surface-dark p-8 rounded-2xl border border-primary/10 shadow-xl relative flex flex-col h-full transition-all">
-                        <div class="mb-6 flex-grow endorsement-text">
-                            <span class="material-symbols-outlined text-primary text-xl mb-2 block">format_quote</span>
-                            <p class="text-slate-300 italic text-sm leading-relaxed">
-                                "It's my pleasure able to work with this amazing teammate. Never out of idea, and you
+                    </article>
+
+                    <article class="endorsement-card jm-card p-6 flex flex-col">
+                        <div class="endorsement-text mb-4">
+                            <span class="font-display text-3xl leading-none text-accent-text block mb-2" aria-hidden="true">&ldquo;</span>
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic">
+                                It's my pleasure able to work with this amazing teammate. Never out of idea, and you
                                 will feel he always be there with a life saving plan. Strive for perfection and ideal is
                                 always his theme and no one will regret to work with, the only regret is we can't have
-                                more opportunities to make more changes together. Best teammate ever!"
+                                more opportunities to make more changes together. Best teammate ever!
                             </p>
                         </div>
-                        <div class="flex items-center gap-4 mt-auto pt-6 border-t border-white/5">
-                            <img alt="Francis Kwok" class="h-12 w-12 rounded-full object-cover border border-primary/30"
-                                src="images/francis-kwok.jpg" />
-                            <div>
-                                <h4 class="text-slate-100 font-bold text-sm">Francis Kwok</h4>
-                                <p class="text-[10px] text-slate-500 uppercase tracking-widest leading-tight">Sr.
-                                    Program Manager</p>
+                        <button type="button" aria-expanded="false"
+                            class="expand-btn self-start font-mono text-[10px] uppercase tracking-[0.12em] text-accent-text mb-4 min-h-[32px] inline-flex items-center gap-1 hover:underline underline-offset-4">
+                            Read full note
+                        </button>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-rule mt-auto">
+                            <img alt="Francis Kwok"
+                                class="h-11 w-11 rounded-full object-cover border border-rule shrink-0"
+                                src="images/francis-kwok.jpg" loading="lazy" />
+                            <div class="min-w-0">
+                                <h3 class="font-display font-bold text-ink text-sm truncate">Francis Kwok</h3>
+                                <p class="font-mono text-[10px] text-muted uppercase tracking-[0.06em] leading-snug">
+                                    Sr. Program Manager
+                                </p>
                             </div>
                         </div>
-                    </div>
-                    <div
-                        class="endorsement-card glow-card bg-surface-dark p-8 rounded-2xl border border-primary/10 shadow-xl relative flex flex-col h-full transition-all">
-                        <div class="mb-6 flex-grow endorsement-text">
-                            <span class="material-symbols-outlined text-primary text-xl mb-2 block">format_quote</span>
-                            <p class="text-slate-300 italic text-sm leading-relaxed">
-                                "Jayraj is technically one of the best resource in the organization. Not only he keeps
+                    </article>
+
+                    <article class="endorsement-card jm-card p-6 flex flex-col">
+                        <div class="endorsement-text mb-4">
+                            <span class="font-display text-3xl leading-none text-accent-text block mb-2" aria-hidden="true">&ldquo;</span>
+                            <p class="text-[15px] leading-[1.65] text-ink/90 italic">
+                                Jayraj is technically one of the best resource in the organization. Not only he keeps
                                 himself updated with latest technologies but makes sure he has in-depth knowledge about
                                 it. His communication skills are great. His solution proposals are very detailed and
                                 explained to business and engineering very clearly. He is very helpful and focuses on
-                                doing the right thing. Keep up the great work!"
+                                doing the right thing. Keep up the great work!
                             </p>
                         </div>
-                        <div class="flex items-center gap-4 mt-auto pt-6 border-t border-white/5">
+                        <button type="button" aria-expanded="false"
+                            class="expand-btn self-start font-mono text-[10px] uppercase tracking-[0.12em] text-accent-text mb-4 min-h-[32px] inline-flex items-center gap-1 hover:underline underline-offset-4">
+                            Read full note
+                        </button>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-rule mt-auto">
                             <img alt="Dhananjay Potey"
-                                class="h-12 w-12 rounded-full object-cover border border-primary/30"
-                                src="images/dhananjay-potey.jpeg" />
-                            <div>
-                                <h4 class="text-slate-100 font-bold text-sm">Dhananjay Potey</h4>
-                                <p class="text-[10px] text-slate-500 uppercase tracking-widest leading-tight">Principal
-                                    Solutions Architect</p>
+                                class="h-11 w-11 rounded-full object-cover border border-rule shrink-0"
+                                src="images/dhananjay-potey.jpeg" loading="lazy" />
+                            <div class="min-w-0">
+                                <h3 class="font-display font-bold text-ink text-sm truncate">Dhananjay Potey</h3>
+                                <p class="font-mono text-[10px] text-muted uppercase tracking-[0.06em] leading-snug">
+                                    Principal Solutions Architect
+                                </p>
                             </div>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
-        <section class="py-12 bg-accent-dark/20 border-y border-white/5">
-            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+
+        <!-- DOCUMENTS STRIP -->
+        <section class="py-12 bg-recessed border-b border-rule">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div>
-                    <h3 class="text-2xl font-bold text-slate-100 mb-2">Architectural Portfolio &amp; Experience</h3>
-                    <p class="text-slate-400">Download the detailed resume or view the executive summary.</p>
+                    <p class="jm-eyebrow mb-2">Dossier</p>
+                    <h2 class="font-display font-bold text-2xl text-ink tracking-[-0.01em]">
+                        Architectural Portfolio &amp; Experience
+                    </h2>
+                    <p class="text-[15px] text-muted mt-1">
+                        Download the detailed resume or view the executive summary.
+                    </p>
                 </div>
-                <div class="flex flex-wrap gap-4">
-                    <a href="documents/Resume_Jayraj_2025.pdf" target="_blank"
-                        class="px-6 py-3 bg-primary text-background-dark font-bold rounded hover:bg-white hover:text-background-dark transition-all flex items-center gap-2">
-                        <span class="material-symbols-outlined text-sm">download</span>
-                        Download Full Resume
+                <div class="flex flex-wrap gap-3">
+                    <a href="documents/Resume_Jayraj_2025.pdf" target="_blank" rel="noopener noreferrer"
+                        class="jm-btn-primary h-11 px-5 inline-flex items-center gap-2 text-sm">
+                        <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg>
+                        Full Resume
                     </a>
-                    <a href="documents/Executive_summary.pdf" target="_blank"
-                        class="px-6 py-3 border border-slate-500 text-slate-300 font-bold rounded hover:border-primary hover:text-primary transition-all flex items-center gap-2">
-                        <span class="material-symbols-outlined text-sm">download</span>
-                        Download Executive Summary
+                    <a href="documents/Executive_summary.pdf" target="_blank" rel="noopener noreferrer"
+                        class="jm-btn-secondary h-11 px-5 inline-flex items-center gap-2 text-sm">
+                        <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" /><path d="M14 2v6h6M8 13h8M8 17h4" /></svg>
+                        Executive Summary
                     </a>
                 </div>
             </div>
         </section>
-        <section class="py-24 bg-accent-dark/20" id="contact">
-            <div class="max-w-7xl mx-auto px-6">
-                <!-- Header -->
-                <div class="text-center mb-16 space-y-4 max-w-2xl mx-auto">
-                    <h2 class="text-4xl lg:text-5xl font-black tracking-tight text-white">
-                        Let's <span class="text-primary">Connect</span>
+
+        <!-- 07 / CONTACT -->
+        <section id="contact" class="py-16 md:py-24">
+            <div class="max-w-wayfinder mx-auto px-5 sm:px-8">
+                <div class="mb-12 max-w-xl">
+                    <p class="jm-eyebrow mb-3">07 / Dispatch</p>
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-ink tracking-[-0.02em] leading-[1.1] mb-4">
+                        Let&rsquo;s Connect
                     </h2>
-                    <p class="text-slate-400 text-lg leading-relaxed">
+                    <p class="text-[16px] leading-[1.6] text-muted">
                         Currently open to strategic partnerships, architectural consulting, and innovative enterprise
                         projects.
                     </p>
                 </div>
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 w-full items-start">
-                    <!-- Contact Form Card -->
-                    <div
-                        class="lg:col-span-7 bg-surface-dark/80 backdrop-blur-xl border border-white/5 rounded-2xl p-8 lg:p-10 shadow-2xl">
-                        <form class="space-y-6" id="contact-form" action="https://formspree.io/f/xlgwpzqv"
-                            method="POST">
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                <div class="group relative">
-                                    <label
-                                        class="block text-xs font-bold uppercase tracking-widest text-primary mb-2 opacity-70 group-focus-within:opacity-100 transition-opacity">Full
-                                        Name</label>
-                                    <input
-                                        class="w-full bg-accent-dark/30 border-b-2 border-white/10 border-x-0 border-t-0 focus:border-primary focus:ring-0 text-white placeholder:text-slate-600 px-0 py-3 transition-all duration-300"
-                                        placeholder="John Doe" type="text" name="name" required />
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-7 jm-card p-6 md:p-8">
+                        <form class="space-y-5" id="contact-form" action="https://formspree.io/f/xlgwpzqv" method="POST">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="contact-name"
+                                        class="block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-muted mb-2">
+                                        Full Name
+                                    </label>
+                                    <input id="contact-name" class="jm-input" placeholder="Your name" type="text"
+                                        name="name" required autocomplete="name" />
                                 </div>
-                                <div class="group relative">
-                                    <label
-                                        class="block text-xs font-bold uppercase tracking-widest text-primary mb-2 opacity-70 group-focus-within:opacity-100 transition-opacity">Email
-                                        Address</label>
-                                    <input
-                                        class="w-full bg-accent-dark/30 border-b-2 border-white/10 border-x-0 border-t-0 focus:border-primary focus:ring-0 text-white placeholder:text-slate-600 px-0 py-3 transition-all duration-300"
-                                        placeholder="you@example.com" type="email" name="email" required />
+                                <div>
+                                    <label for="contact-email"
+                                        class="block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-muted mb-2">
+                                        Email Address
+                                    </label>
+                                    <input id="contact-email" class="jm-input" placeholder="you@example.com"
+                                        type="email" name="email" required autocomplete="email" />
                                 </div>
                             </div>
-                            <div class="group relative">
-                                <label
-                                    class="block text-xs font-bold uppercase tracking-widest text-primary mb-2 opacity-70 group-focus-within:opacity-100 transition-opacity">Subject</label>
-                                <input
-                                    class="w-full bg-accent-dark/30 border-b-2 border-white/10 border-x-0 border-t-0 focus:border-primary focus:ring-0 text-white placeholder:text-slate-600 px-0 py-3 transition-all duration-300"
-                                    placeholder="Strategic Partnership" type="text" name="subject" required />
+                            <div>
+                                <label for="contact-subject"
+                                    class="block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-muted mb-2">
+                                    Subject
+                                </label>
+                                <input id="contact-subject" class="jm-input" placeholder="Strategic Partnership"
+                                    type="text" name="subject" required />
                             </div>
-                            <div class="group relative">
-                                <label
-                                    class="block text-xs font-bold uppercase tracking-widest text-primary mb-2 opacity-70 group-focus-within:opacity-100 transition-opacity">Message</label>
-                                <textarea
-                                    class="w-full bg-accent-dark/30 border-b-2 border-white/10 border-x-0 border-t-0 focus:border-primary focus:ring-0 text-white placeholder:text-slate-600 px-0 py-3 transition-all duration-300 resize-none"
-                                    placeholder="Tell me about your project..." rows="5" name="message"
+                            <div>
+                                <label for="contact-message"
+                                    class="block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-muted mb-2">
+                                    Message
+                                </label>
+                                <textarea id="contact-message" class="jm-input resize-y min-h-[132px]"
+                                    placeholder="Tell me about your project or challenge..." rows="5" name="message"
                                     required></textarea>
                             </div>
-                            <div class="pt-4 flex flex-col items-start gap-4">
-                                <button
-                                    class="w-full md:w-auto px-10 py-4 bg-primary text-background-dark font-bold text-sm uppercase tracking-widest rounded-lg hover:shadow-[0_0_20px_rgba(37,244,195,0.4)] hover:-translate-y-0.5 transition-all duration-300"
-                                    type="submit">
+                            <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+                                <button class="jm-btn-primary h-12 px-7 inline-flex items-center gap-2 text-sm" type="submit">
                                     Send Message
+                                    <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
                                 </button>
-                                <div class="flex items-center gap-2 text-slate-500 text-sm">
-                                    <span class="material-symbols-outlined text-sm text-secondary-gold">schedule</span>
-                                    <span>I typically respond within 24 hours</span>
-                                </div>
+                                <span class="font-mono text-[11px] text-muted inline-flex items-center gap-1.5">
+                                    <svg class="w-4 h-4 text-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg>
+                                    Typically replies within 24h
+                                </span>
                             </div>
                         </form>
                     </div>
-                    <!-- Side Panel: Contact Info -->
-                    <div class="lg:col-span-5 space-y-8">
-                        <div
-                            class="bg-surface-dark/80 backdrop-blur-xl border border-white/5 rounded-2xl p-8 shadow-xl">
-                            <h3 class="text-xl font-bold text-white mb-8 border-l-4 border-secondary-gold pl-4">
-                                Contact Information</h3>
-                            <div class="space-y-8">
-                                <div class="flex items-start gap-5 group">
-                                    <div
-                                        class="size-12 rounded-xl bg-primary/10 flex items-center justify-center border border-primary/20 text-primary group-hover:bg-primary group-hover:text-background-dark transition-all duration-300 shadow-lg shadow-primary/5">
-                                        <span class="material-symbols-outlined">mail</span>
-                                    </div>
-                                    <div class="space-y-1">
-                                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Email</p>
-                                        <a class="text-white hover:text-primary transition-colors font-medium"
-                                            href="mailto:jayraj.miniyar@gmail.com">jayraj.miniyar@gmail.com</a>
-                                    </div>
+
+                    <!-- Contact Side Panel -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <div class="jm-card p-6 md:p-7 space-y-6">
+                            <h3 class="font-display font-bold text-lg text-ink border-l-2 border-jm-accent pl-3">
+                                Contact Information
+                            </h3>
+
+                            <div class="flex items-start gap-4">
+                                <div class="h-11 w-11 rounded-btn bg-recessed border border-rule flex items-center justify-center text-accent-text shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
                                 </div>
-                                <div class="flex items-start gap-5 group">
-                                    <div
-                                        class="size-12 rounded-xl bg-primary/10 flex items-center justify-center border border-primary/20 text-primary group-hover:bg-primary group-hover:text-background-dark transition-all duration-300 shadow-lg shadow-primary/5">
-                                        <span class="material-symbols-outlined">location_on</span>
-                                    </div>
-                                    <div class="space-y-1">
-                                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Location
-                                        </p>
-                                        <p class="text-white font-medium">Pune, India</p>
-                                    </div>
+                                <div class="min-w-0">
+                                    <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted mb-0.5">Email</p>
+                                    <a class="jm-inline-link text-ink font-semibold text-[15px] break-all"
+                                        href="mailto:jayraj.miniyar@gmail.com">jayraj.miniyar@gmail.com</a>
                                 </div>
-                                <div class="flex items-start gap-5 group">
-                                    <div
-                                        class="size-12 rounded-xl bg-primary/10 flex items-center justify-center border border-primary/20 text-primary group-hover:bg-primary group-hover:text-background-dark transition-all duration-300 shadow-lg shadow-primary/5">
-                                        <span class="material-symbols-outlined">share</span>
-                                    </div>
-                                    <div class="space-y-4">
-                                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Social
-                                            Presence</p>
-                                        <div class="flex items-center gap-4">
-                                            <a class="p-2 rounded-lg bg-accent-dark/40 border border-white/5 text-slate-400 hover:text-primary hover:border-primary/50 transition-all"
-                                                href="https://www.linkedin.com/in/jminiyar/" target="_blank"
-                                                title="LinkedIn">
-                                                <svg class="size-5 fill-current" viewBox="0 0 24 24">
-                                                    <path
-                                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
-                                                    </path>
-                                                </svg>
-                                            </a>
-                                            <a class="p-2 rounded-lg bg-accent-dark/40 border border-white/5 text-slate-400 hover:text-primary hover:border-primary/50 transition-all"
-                                                href="https://github.com/jayy2kok" target="_blank" title="GitHub">
-                                                <svg class="size-5 fill-current" viewBox="0 0 24 24">
-                                                    <path
-                                                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z">
-                                                    </path>
-                                                </svg>
-                                            </a>
-                                        </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="h-11 w-11 rounded-btn bg-recessed border border-rule flex items-center justify-center text-accent-text shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                                </div>
+                                <div>
+                                    <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted mb-0.5">Location</p>
+                                    <p class="text-ink font-semibold text-[15px]">Pune, India</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="h-11 w-11 rounded-btn bg-recessed border border-rule flex items-center justify-center text-accent-text shrink-0">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98" /></svg>
+                                </div>
+                                <div>
+                                    <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-muted mb-2">Social Presence</p>
+                                    <div class="flex items-center gap-2.5">
+                                        <a class="jm-btn-secondary h-11 w-11 inline-flex items-center justify-center"
+                                            href="https://www.linkedin.com/in/jminiyar/" target="_blank"
+                                            rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+                                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                            </svg>
+                                        </a>
+                                        <a class="jm-btn-secondary h-11 w-11 inline-flex items-center justify-center"
+                                            href="https://github.com/jayy2kok" target="_blank"
+                                            rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                            </svg>
+                                        </a>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <!-- Strategic Note -->
-                        <div
-                            class="bg-secondary-gold/5 border border-secondary-gold/20 rounded-2xl p-6 relative overflow-hidden group">
-                            <div
-                                class="absolute -right-4 -bottom-4 size-24 bg-secondary-gold/10 rounded-full blur-2xl group-hover:bg-secondary-gold/20 transition-all duration-700">
-                            </div>
-                            <p class="text-secondary-gold text-sm font-semibold mb-2 flex items-center gap-2">
-                                <span class="material-symbols-outlined text-sm">verified</span>
+
+                        <aside class="bg-recessed border border-rule border-l-2 border-l-jm-accent rounded-card p-6">
+                            <p class="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-accent-text mb-2 flex items-center gap-2">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 15.09 5.26 19.5 5.5 19.74 9.91 22.99 13 19.74 16.09 19.5 20.5 15.09 20.74 12 24 8.91 20.74 4.5 20.5 4.26 16.09 1.01 13 4.26 9.91 4.5 5.5 8.91 5.26 12 2Z" transform="scale(0.88) translate(1.6 1)" /><path d="m9 12 2 2 4-4" /></svg>
                                 Professional Note
                             </p>
-                            <p class="text-slate-300 text-sm leading-relaxed">
+                            <p class="text-[15px] leading-[1.65] text-ink/90">
                                 If it involves untangling legacy spaghetti, orchestrating payment rails across 90+
-                                countries, or architecting platforms that move billions — you have my attention.
-                                Currently seeking high-impact architecture roles in corporate banking & payments. Drop
-                                the challenge in the subject line; I'll bring the blueprint.
+                                countries, or architecting platforms that move billions &mdash; you have my attention.
+                                Currently seeking high-impact architecture roles in corporate banking &amp; payments.
+                                Drop the challenge in the subject line; I&rsquo;ll bring the blueprint.
                             </p>
-                        </div>
+                        </aside>
                     </div>
                 </div>
             </div>
         </section>
     </main>
-    <footer class="bg-background-dark border-t border-white/5 py-12">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+
+    <!-- Footer -->
+    <footer class="bg-recessed border-t border-rule py-10">
+        <div class="max-w-wayfinder mx-auto px-5 sm:px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
             <div>
-                <div class="flex items-center gap-3 mb-2">
-                    <div
-                        class="h-8 w-8 bg-primary/10 rounded border border-primary/30 flex items-center justify-center text-primary font-bold text-sm">
-                        JM</div>
-                    <span class="text-slate-100 font-bold">Jayraj Miniyar</span>
-                </div>
-                <p class="text-slate-500 text-sm">Enterprise Architect | Global Payments Specialist</p>
+                <a href="#top" class="inline-flex items-center gap-2 mb-2" aria-label="Back to top — JM360">
+                    <svg class="h-6 w-auto block" viewBox="0 0 320 96" fill="none" role="img" aria-hidden="true">
+                        <g transform="translate(6 14) scale(0.34)">
+                            <g stroke="currentColor" stroke-width="15" stroke-linecap="round">
+                                <path d="M175.2 127.4 A80 80 0 0 1 127.4 175.2" />
+                                <path d="M72.6 175.2 A80 80 0 0 1 24.8 127.4" />
+                                <path d="M24.8 72.6 A80 80 0 0 1 72.6 24.8" />
+                                <path d="M127.4 24.8 A80 80 0 0 1 175.2 72.6" />
+                            </g>
+                            <path
+                                d="M100 28 L118 82 L172 100 L118 118 L100 172 L82 118 L28 100 L82 82 Z"
+                                fill="#FF6B4A" stroke="#FF6B4A" stroke-width="6" stroke-linejoin="round" />
+                        </g>
+                        <text x="84" y="66" font-family="'Outfit', sans-serif" font-size="58" font-weight="700"
+                            letter-spacing="-1" fill="currentColor">JM36</text>
+                        <circle cx="256" cy="46" r="20" stroke="#FF6B4A" stroke-width="10" />
+                        <path d="M256 34 L260 42 L268 46 L260 50 L256 58 L252 50 L244 46 L252 42 Z" fill="#FF6B4A" />
+                    </svg>
+                </a>
+                <p class="text-sm text-muted">Jayraj Miniyar &middot; Enterprise Architect &middot; Global Payments Specialist</p>
             </div>
-            <div class="flex flex-col items-center md:items-end gap-2">
-                <div class="text-slate-400 text-sm flex items-center gap-4">
+            <div class="flex flex-col md:items-end gap-1.5">
+                <div class="font-mono text-[11px] text-muted uppercase tracking-[0.1em] flex items-center gap-3">
                     <span>MCA</span>
-                    <span class="h-1 w-1 bg-slate-700 rounded-full"></span>
+                    <span class="w-1 h-1 rounded-full bg-jm-accent" aria-hidden="true"></span>
                     <span>PG-DAC (C-DAC)</span>
                 </div>
-                <p class="text-slate-600 text-[10px] uppercase tracking-widest mt-2">© 2024 Jayraj Miniyar. All rights
-                    reserved.</p>
+                <p class="font-mono text-[11px] text-muted tracking-[0.06em]">
+                    &copy; 2026 Jayraj Miniyar &middot; jm360.in
+                </p>
             </div>
         </div>
     </footer>
 
     <script>
-        // Dynamic Experience Counter
-        function calculateExperience() {
+        // Dynamic Experience Counter (since March 2008)
+        (function calculateExperience() {
             const startDate = new Date(2008, 2, 1);
             const today = new Date();
             let years = today.getFullYear() - startDate.getFullYear();
-            let months = today.getMonth() - startDate.getMonth();
+            const months = today.getMonth() - startDate.getMonth();
             if (months < 0 || (months === 0 && today.getDate() < startDate.getDate())) {
                 years--;
             }
-            document.getElementById('experience-counter').textContent = years + '+';
-            document.getElementById('hero-experience-years').textContent = years;
-        }
-        calculateExperience();
+            const heroCounter = document.getElementById('experience-counter');
+            const heroText = document.getElementById('hero-experience-years');
+            if (heroCounter) heroCounter.textContent = years + '+';
+            if (heroText) heroText.textContent = years;
+        })();
 
-        // Endorsement Click-to-Expand
-        (function () {
+        // Theme Toggle (Deep Espresso <-> Warm Parchment)
+        (function initThemeToggle() {
+            const root = document.documentElement;
+            const btn = document.getElementById('theme-toggle');
+            const sun = document.getElementById('theme-icon-sun');
+            const moon = document.getElementById('theme-icon-moon');
+            const label = document.getElementById('theme-label');
+            const metaTheme = document.getElementById('meta-theme-color');
+
+            function syncUI() {
+                const isDark = root.classList.contains('dark');
+                if (sun) sun.classList.toggle('hidden', !isDark);
+                if (moon) moon.classList.toggle('hidden', isDark);
+                if (label) label.textContent = isDark ? 'Paper' : 'Espresso';
+                if (btn) {
+                    btn.setAttribute('aria-pressed', String(!isDark));
+                    btn.setAttribute(
+                        'aria-label',
+                        isDark ? 'Switch to light parchment theme' : 'Switch to dark espresso theme'
+                    );
+                }
+                if (metaTheme) metaTheme.setAttribute('content', isDark ? '#161210' : '#F4F1E8');
+            }
+
+            syncUI();
+
+            if (btn) {
+                btn.addEventListener('click', function () {
+                    const isDark = root.classList.toggle('dark');
+                    try {
+                        localStorage.setItem('jm360-theme', isDark ? 'dark' : 'light');
+                    } catch (e) { /* storage unavailable */ }
+                    syncUI();
+                });
+            }
+        })();
+
+        // Mobile Navigation Toggle
+        (function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('menu-icon-open');
+            const closeIcon = document.getElementById('menu-icon-close');
+            if (!btn || !menu) return;
+
+            function setOpen(open) {
+                menu.classList.toggle('hidden', !open);
+                btn.setAttribute('aria-expanded', String(open));
+                if (openIcon) openIcon.classList.toggle('hidden', open);
+                if (closeIcon) closeIcon.classList.toggle('hidden', !open);
+            }
+
+            btn.addEventListener('click', function () {
+                setOpen(menu.classList.contains('hidden'));
+            });
+
+            menu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () { setOpen(false); });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !menu.classList.contains('hidden')) {
+                    setOpen(false);
+                    btn.focus();
+                }
+            });
+        })();
+
+        // Active Section Highlighting in Desktop Nav
+        (function initScrollSpy() {
+            const links = Array.from(document.querySelectorAll('header nav[aria-label="Primary"] a.jm-nav-link'));
+            const sections = links
+                .map(function (a) { return document.querySelector(a.getAttribute('href')); })
+                .filter(Boolean);
+            if (!('IntersectionObserver' in window) || !sections.length) return;
+
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    const id = '#' + entry.target.id;
+                    links.forEach(function (a) {
+                        a.classList.toggle('is-active', a.getAttribute('href') === id);
+                    });
+                });
+            }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+
+            sections.forEach(function (s) { observer.observe(s); });
+        })();
+
+        // Endorsement Click & Keyboard Expand
+        (function initEndorsements() {
             const grid = document.querySelector('.endorsement-grid');
             const cards = document.querySelectorAll('.endorsement-card');
 
             function collapseAll() {
-                cards.forEach(c => c.classList.remove('expanded'));
+                cards.forEach(function (c) {
+                    c.classList.remove('expanded');
+                    const btn = c.querySelector('.expand-btn');
+                    if (btn) {
+                        btn.setAttribute('aria-expanded', 'false');
+                        btn.textContent = 'Read full note';
+                    }
+                });
                 if (grid) grid.classList.remove('has-expanded');
             }
 
-            cards.forEach(card => {
-                card.addEventListener('click', function (e) {
-                    e.stopPropagation();
-                    const isExpanded = this.classList.contains('expanded');
-                    collapseAll();
-                    if (!isExpanded) {
-                        this.classList.add('expanded');
-                        if (grid) grid.classList.add('has-expanded');
+            function toggleCard(card) {
+                const isExpanded = card.classList.contains('expanded');
+                collapseAll();
+                if (!isExpanded) {
+                    card.classList.add('expanded');
+                    const btn = card.querySelector('.expand-btn');
+                    if (btn) {
+                        btn.setAttribute('aria-expanded', 'true');
+                        btn.textContent = 'Collapse note';
                     }
-                });
+                    if (grid) grid.classList.add('has-expanded');
+                }
+            }
+
+            cards.forEach(function (card) {
+                const btn = card.querySelector('.expand-btn');
+                if (btn) {
+                    btn.addEventListener('click', function (e) {
+                        e.stopPropagation();
+                        toggleCard(card);
+                    });
+                }
             });
 
             document.addEventListener('click', function (e) {
-                if (!e.target.closest('.endorsement-card')) {
-                    collapseAll();
-                }
+                if (!e.target.closest('.endorsement-card')) collapseAll();
             });
             document.addEventListener('keydown', function (e) {
                 if (e.key === 'Escape') collapseAll();
