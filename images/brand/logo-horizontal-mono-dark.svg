@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" fill="none" role="img" aria-label="jm360 horizontal lockup, mono dark">
+  <g transform="translate(6 14) scale(0.34)">
+    <g stroke="#161210" stroke-width="15" stroke-linecap="round">
+      <path d="M175.2 127.4 A80 80 0 0 1 127.4 175.2"/>
+      <path d="M72.6 175.2 A80 80 0 0 1 24.8 127.4"/>
+      <path d="M24.8 72.6 A80 80 0 0 1 72.6 24.8"/>
+      <path d="M127.4 24.8 A80 80 0 0 1 175.2 72.6"/>
+    </g>
+    <path d="M100 28 L118 82 L172 100 L118 118 L100 172 L82 118 L28 100 L82 82 Z" fill="#161210" stroke="#161210" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <text x="84" y="66" font-family="'Outfit','Segoe UI',Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-1" fill="#161210">JM36</text>
+  <circle cx="256" cy="46" r="20" stroke="#161210" stroke-width="10"/>
+  <path d="M256 34 L260 42 L268 46 L260 50 L256 58 L252 50 L244 46 L252 42 Z" fill="#161210"/>
+</svg>
