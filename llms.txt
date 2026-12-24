@@ -1,0 +1,56 @@
+# Jayraj Miniyar — JM360
+
+> Enterprise Architect & Technology Leader with 18+ years of experience architecting global financial systems, high-throughput payment processing, and scalable API platforms across 90+ countries for top-tier investment banks (Deutsche Bank, Citi, HSBC). Based in Pune, India.
+
+## Profile & Contact
+- Name: Jayraj Miniyar
+- Title: Enterprise Architect & Director (Lead Delivery Engineer, Market Risk & Treasury Risk)
+- Current Organization: Deutsche Bank (Jan 2025 – Present)
+- Location: Pune, India (18.52° N, 73.86° E)
+- Website: https://jm360.in/
+- Email: jayraj.miniyar@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jminiyar/
+- GitHub: https://github.com/jayy2kok
+- Availability note on site: Open to strategic partnerships, architectural consulting, and innovative enterprise projects.
+
+## Key Documents
+- [Full Resume (PDF)](https://jm360.in/documents/Jayraj_Miniyar_Resume.pdf): Complete curriculum vitae.
+- [Executive Summary (PDF)](https://jm360.in/documents/Executive_summary.pdf): Concise leadership and architecture summary.
+- [Plum Talent Assessment](https://secure.plum.io/en/p/3kG6SvaBz3dm3-aK4rguhQ): Verified strengths in Innovation, Decision Making, and Communication.
+
+## Core Technical Expertise
+- Architecture: TOGAF, Microservices, Event-Driven, Serverless
+- Cloud & DevOps: AWS, GCP, Kubernetes, Terraform
+- Languages & Frameworks: Java, Spring Boot, Spring Cloud
+- Integration & Payments: MuleSoft, SWIFT, SWIFT gpi, ISO 20022, OAuth 2.0, OIDC, SAML, PKI
+
+## Professional Journey
+- **Deutsche Bank** — Director (Jan 2025 – Present): Lead Delivery Engineer for Market Risk & Treasury Risk function; managing engineering deliveries for risk assessment and financial reporting in Investment Banking.
+- **Citi** (3 yrs 10 mos)
+  - Senior Vice President (Aug 2023 – Dec 2024): CitiDirect entitlements modernization to OAuth 2.0; championed Developer Portal & Sandbox for client onboarding.
+  - Vice President (Mar 2021 – Jul 2023): CitiConnect API Channel (110+ members, 90+ countries); designed Express Payments platform.
+- **HSBC** (12 yrs 8 mos)
+  - API Delivery Lead (Nov 2019 – Oct 2020): Retail bank API delivery at HSBC USA, Arlington Heights.
+  - Senior Architect (Sep 2017 – Oct 2019): SWIFT gpi payment tracking for global corporate customers; Mobile Banking APIs for HSBC Retail.
+  - Engineering Consultant (Aug 2017 – Feb 2018): HSBCnet Track Payments using MuleSoft & PCF; API Governance Lead for corporate banking APIs.
+  - Consultant Specialist (Mar 2014 – Aug 2017): Beneficiary Management (OTP & Smart Card auth); Exception Management (Lockbox).
+  - Senior Software Engineer (Mar 2011 – Feb 2014): Account Opening & Maintenance; reusable document upload module.
+  - Onsite Coordinator (Mar 2013 – Dec 2013): HSBCnet–Pershing SSO integration (SAML & PKI).
+  - Software Engineer (Mar 2008 – Feb 2011): Core HSBCnet platform development.
+
+## High-Impact Projects
+- **HSBCnet Track Payments**: Real-time tracking engine for high-value cross-border payments (99.99% uptime reliability, real-time visibility). Stack: Java, MuleSoft, SWIFT gpi, Spring Cloud. Product page: https://www.business.hsbc.ae/en-gb/products/hsbcnet-track-payments
+- **CitiConnect Global API**: Institutional API ecosystem for automated cash management and liquidity services (50M+ daily API calls, sub-100ms response latency). Stack: AWS, Kubernetes, OIDC, Microservices. Product page: https://www.citigroup.com/global/insights/citiconnect-api
+
+## Certifications
+- TOGAF 9 Certified — The Open Group
+- Build Infrastructure with Terraform on Google Cloud — Google Cloud Skill Badge
+- Implement Load Balancing on Compute Engine — Google Cloud Skill Badge
+- Develop Your Google Cloud Network — Google Cloud Skill Badge
+- Deploy Kubernetes Applications on Google Cloud — Google Cloud Skill Badge
+- Implement Cloud Security Fundamentals on Google Cloud — Google Cloud Skill Badge
+- Build a Secure Google Cloud Network — Google Cloud Skill Badge
+- Set Up an App Dev Environment on Google Cloud — Google Cloud Skill Badge
+
+## Leadership & Endorsements
+Endorsed by senior engineering and payments leaders (including Director / Head of Engineering, Managing Director of Payments, and peers) for strategic architecture, payment domain depth, stakeholder communication, delivery focus, building high-performance teams, and mentorship.
